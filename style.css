@@ -48,11 +48,18 @@ body {
   font-size: clamp(2rem, 5vw, 4rem);
 }
 
-.hero p:last-child {
+.hero p:last-child,
+.data-version {
   max-width: 680px;
   margin-bottom: 0;
   font-size: 1.1rem;
   line-height: 1.6;
+}
+
+.data-version {
+  margin-top: 12px;
+  font-size: .9rem;
+  opacity: .86;
 }
 
 .level-picker {
