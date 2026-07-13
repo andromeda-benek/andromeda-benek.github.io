@@ -88,74 +88,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "шайба",
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня хоккей на _____ арене.",
+            "fullRu": "Сегодня хоккей на маленькой арене.",
+            "translationPl": "Dzisiaj hokej jest na małej arenie."
+          },
+          {
+            "answer": "красная",
+            "translation": "czerwona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это красная команда.",
+            "translationPl": "To jest czerwona drużyna."
+          },
+          {
+            "answer": "Вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "_____ ловит шайбу.",
+            "fullRu": "Вратарь ловит шайбу.",
+            "translationPl": "Bramkarz łapie krążek."
+          },
+          {
+            "answer": "Шайба",
             "translation": "krążek",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово шайба.",
-            "translationPl": "Na lekcji 1 jest słowo „krążek”."
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "ворота",
-            "translation": "bramka",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово ворота.",
-            "translationPl": "Na lekcji 1 jest słowo „bramka”."
-          },
-          {
-            "answer": "судья",
-            "translation": "sędzia",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово судья.",
-            "translationPl": "Na lekcji 1 jest słowo „sędzia”."
-          },
-          {
-            "answer": "тренер",
-            "translation": "trener",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово тренер.",
-            "translationPl": "Na lekcji 1 jest słowo „trener”."
-          },
-          {
-            "answer": "команда",
-            "translation": "drużyna",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово команда.",
-            "translationPl": "Na lekcji 1 jest słowo „drużyna”."
-          },
-          {
-            "answer": "игрок",
-            "translation": "zawodnik",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово игрок.",
-            "translationPl": "Na lekcji 1 jest słowo „zawodnik”."
-          },
-          {
-            "answer": "матч",
-            "translation": "mecz",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово матч.",
-            "translationPl": "Na lekcji 1 jest słowo „mecz”."
-          },
-          {
-            "answer": "период",
-            "translation": "tercja",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово период.",
-            "translationPl": "Na lekcji 1 jest słowo „tercja”."
-          },
-          {
-            "answer": "атака",
-            "translation": "atak",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово атака.",
-            "translationPl": "Na lekcji 1 jest słowo „atak”."
-          },
-          {
-            "answer": "оборона",
-            "translation": "obrona",
-            "textWithGap": "На уроке 1 есть слово _____.",
-            "fullRu": "На уроке 1 есть слово оборона.",
-            "translationPl": "Na lekcji 1 jest słowo „obrona”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 1 _____.",
+            "fullRu": "Текст 1 простой.",
+            "translationPl": "Tekst 1 jest prosty."
           }
         ]
       }
@@ -241,74 +206,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лед",
-            "translation": "lód",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово лед.",
-            "translationPl": "Na lekcji 2 jest słowo „lód”."
+            "answer": "школьном",
+            "translation": "szkolnym",
+            "textWithGap": "Сегодня хоккей на _____ льду.",
+            "fullRu": "Сегодня хоккей на школьном льду.",
+            "translationPl": "Dzisiaj hokej jest na szkolnym lodzie."
           },
           {
-            "answer": "клюшка",
-            "translation": "kij",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово клюшка.",
-            "translationPl": "Na lekcji 2 jest słowo „kij”."
+            "answer": "синяя",
+            "translation": "niebieska",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это синяя команда.",
+            "translationPl": "To jest niebieska drużyna."
           },
           {
-            "answer": "конёк",
-            "translation": "łyżwa",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово конёк.",
-            "translationPl": "Na lekcji 2 jest słowo „łyżwa”."
+            "answer": "передачу",
+            "translation": "podanie",
+            "textWithGap": "Защитник делает _____.",
+            "fullRu": "Защитник делает передачу.",
+            "translationPl": "Obrońca wykonuje podanie."
           },
           {
-            "answer": "шлем",
-            "translation": "kask",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово шлем.",
-            "translationPl": "Na lekcji 2 jest słowo „kask”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "форма",
-            "translation": "strój",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово форма.",
-            "translationPl": "Na lekcji 2 jest słowo „strój”."
-          },
-          {
-            "answer": "свитер",
-            "translation": "koszulka",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово свитер.",
-            "translationPl": "Na lekcji 2 jest słowo „koszulka”."
-          },
-          {
-            "answer": "маска",
-            "translation": "maska",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово маска.",
-            "translationPl": "Na lekcji 2 jest słowo „maska”."
-          },
-          {
-            "answer": "щитки",
-            "translation": "parkany",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово щитки.",
-            "translationPl": "Na lekcji 2 jest słowo „parkany”."
-          },
-          {
-            "answer": "перчатка",
-            "translation": "rękawica",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово перчатка.",
-            "translationPl": "Na lekcji 2 jest słowo „rękawica”."
-          },
-          {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "На уроке 2 есть слово _____.",
-            "fullRu": "На уроке 2 есть слово болельщик.",
-            "translationPl": "Na lekcji 2 jest słowo „kibic”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 2 _____.",
+            "fullRu": "Текст 2 простой.",
+            "translationPl": "Tekst 2 jest prosty."
           }
         ]
       }
@@ -394,74 +324,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово трибуна.",
-            "translationPl": "Na lekcji 3 jest słowo „trybuna”."
+            "answer": "клуба",
+            "translation": "klubu",
+            "textWithGap": "Сегодня хоккей во дворе _____.",
+            "fullRu": "Сегодня хоккей во дворе клуба.",
+            "translationPl": "Dzisiaj hokej jest na klubowym podwórku."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово разминка.",
-            "translationPl": "Na lekcji 3 jest słowo „rozgrzewka”."
+            "answer": "белая",
+            "translation": "biała",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это белая команда.",
+            "translationPl": "To jest biała drużyna."
           },
           {
-            "answer": "сирена",
-            "translation": "syrena",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово сирена.",
-            "translationPl": "Na lekcji 3 jest słowo „syrena”."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота.",
+            "fullRu": "Нападающий закрывает ворота.",
+            "translationPl": "Napastnik zamyka bramkę."
           },
           {
-            "answer": "табло",
-            "translation": "tablica wyników",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово табло.",
-            "translationPl": "Na lekcji 3 jest słowo „tablica wyników”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "счёт",
-            "translation": "wynik",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово счёт.",
-            "translationPl": "Na lekcji 3 jest słowo „wynik”."
-          },
-          {
-            "answer": "победа",
-            "translation": "zwycięstwo",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово победа.",
-            "translationPl": "Na lekcji 3 jest słowo „zwycięstwo”."
-          },
-          {
-            "answer": "поражение",
-            "translation": "porażka",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово поражение.",
-            "translationPl": "Na lekcji 3 jest słowo „porażka”."
-          },
-          {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово турнир.",
-            "translationPl": "Na lekcji 3 jest słowo „turniej”."
-          },
-          {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово финал.",
-            "translationPl": "Na lekcji 3 jest słowo „finał”."
-          },
-          {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "На уроке 3 есть слово _____.",
-            "fullRu": "На уроке 3 есть слово форчекинг.",
-            "translationPl": "Na lekcji 3 jest słowo „forechecking”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 3 _____.",
+            "fullRu": "Текст 3 простой.",
+            "translationPl": "Tekst 3 jest prosty."
           }
         ]
       }
@@ -547,74 +442,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово бэкчекинг.",
-            "translationPl": "Na lekcji 4 jest słowo „backchecking”."
+            "answer": "спорта",
+            "translation": "sportu",
+            "textWithGap": "Сегодня хоккей в новом дворце _____.",
+            "fullRu": "Сегодня хоккей в новом дворце спорта.",
+            "translationPl": "Dzisiaj hokej jest w nowym pałacu sportu."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово вбрасывание.",
-            "translationPl": "Na lekcji 4 jest słowo „wznowienie”."
+            "answer": "зелёная",
+            "translation": "zielona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это зелёная команда.",
+            "translationPl": "To jest zielona drużyna."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово добивание.",
-            "translationPl": "Na lekcji 4 jest słowo „dobitka”."
+            "answer": "начинает",
+            "translation": "zaczyna",
+            "textWithGap": "Капитан _____ атаку.",
+            "fullRu": "Капитан начинает атаку.",
+            "translationPl": "Kapitan zaczyna atak."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово отскок.",
-            "translationPl": "Na lekcji 4 jest słowo „odbicie”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово пятак.",
-            "translationPl": "Na lekcji 4 jest słowo „pole bramkowe”."
-          },
-          {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово борт.",
-            "translationPl": "Na lekcji 4 jest słowo „banda”."
-          },
-          {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово звено.",
-            "translationPl": "Na lekcji 4 jest słowo „formacja”."
-          },
-          {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово раскатка.",
-            "translationPl": "Na lekcji 4 jest słowo „rozjazd”."
-          },
-          {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово удаление.",
-            "translationPl": "Na lekcji 4 jest słowo „kara”."
-          },
-          {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "На уроке 4 есть слово _____.",
-            "fullRu": "На уроке 4 есть слово силовой.",
-            "translationPl": "Na lekcji 4 jest słowo „gra ciałem”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 4 _____.",
+            "fullRu": "Текст 4 простой.",
+            "translationPl": "Tekst 4 jest prosty."
           }
         ]
       }
@@ -700,74 +560,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово перехват.",
-            "translationPl": "Na lekcji 5 jest słowo „przechwyt”."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня хоккей на _____ площадке.",
+            "fullRu": "Сегодня хоккей на тренировочной площадке.",
+            "translationPl": "Dzisiaj hokej jest na lodowisku treningowym."
           },
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово контратака.",
-            "translationPl": "Na lekcji 5 jest słowo „kontratak”."
+            "answer": "чёрная",
+            "translation": "czarna",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это чёрная команда.",
+            "translationPl": "To jest czarna drużyna."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово розыгрыш.",
-            "translationPl": "Na lekcji 5 jest słowo „rozegranie”."
+            "answer": "слушает",
+            "translation": "słucha",
+            "textWithGap": "Молодой игрок _____ тренера.",
+            "fullRu": "Молодой игрок слушает тренера.",
+            "translationPl": "Młody zawodnik słucha trenera."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово диагональ.",
-            "translationPl": "Na lekcji 5 jest słowo „diagonala”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово фланг.",
-            "translationPl": "Na lekcji 5 jest słowo „flanka”."
-          },
-          {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово нейтральный.",
-            "translationPl": "Na lekcji 5 jest słowo „neutralny”."
-          },
-          {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово позиционный.",
-            "translationPl": "Na lekcji 5 jest słowo „pozycyjny”."
-          },
-          {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово прессинг.",
-            "translationPl": "Na lekcji 5 jest słowo „pressing”."
-          },
-          {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово темп.",
-            "translationPl": "Na lekcji 5 jest słowo „tempo”."
-          },
-          {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "На уроке 5 есть слово _____.",
-            "fullRu": "На уроке 5 есть слово ритм.",
-            "translationPl": "Na lekcji 5 jest słowo „rytm”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 5 _____.",
+            "fullRu": "Текст 5 простой.",
+            "translationPl": "Tekst 5 jest prosty."
           }
         ]
       }
@@ -853,74 +678,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово баланс.",
-            "translationPl": "Na lekcji 6 jest słowo „balans”."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня хоккей на _____ арене.",
+            "fullRu": "Сегодня хоккей на маленькой арене.",
+            "translationPl": "Dzisiaj hokej jest na małej arenie."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово компактность.",
-            "translationPl": "Na lekcji 6 jest słowo „kompaktowość”."
+            "answer": "красная",
+            "translation": "czerwona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это красная команда.",
+            "translationPl": "To jest czerwona drużyna."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово интенсивность.",
-            "translationPl": "Na lekcji 6 jest słowo „intensywność”."
+            "answer": "Вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "_____ ловит шайбу.",
+            "fullRu": "Вратарь ловит шайбу.",
+            "translationPl": "Bramkarz łapie krążek."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово структура.",
-            "translationPl": "Na lekcji 6 jest słowo „struktura”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово реализация.",
-            "translationPl": "Na lekcji 6 jest słowo „skuteczność”."
-          },
-          {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово дисциплина.",
-            "translationPl": "Na lekcji 6 jest słowo „dyscyplina”."
-          },
-          {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово инициатива.",
-            "translationPl": "Na lekcji 6 jest słowo „inicjatywa”."
-          },
-          {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово адаптация.",
-            "translationPl": "Na lekcji 6 jest słowo „adaptacja”."
-          },
-          {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово микромомент.",
-            "translationPl": "Na lekcji 6 jest słowo „mikromoment”."
-          },
-          {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "На уроке 6 есть слово _____.",
-            "fullRu": "На уроке 6 есть слово асимметрия.",
-            "translationPl": "Na lekcji 6 jest słowo „asymetria”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 6 _____.",
+            "fullRu": "Текст 6 простой.",
+            "translationPl": "Tekst 6 jest prosty."
           }
         ]
       }
@@ -1006,74 +796,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово транзиция.",
-            "translationPl": "Na lekcji 7 jest słowo „tranzycja”."
+            "answer": "школьном",
+            "translation": "szkolnym",
+            "textWithGap": "Сегодня хоккей на _____ льду.",
+            "fullRu": "Сегодня хоккей на школьном льду.",
+            "translationPl": "Dzisiaj hokej jest na szkolnym lodzie."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово перегруз.",
-            "translationPl": "Na lekcji 7 jest słowo „przeciążenie”."
+            "answer": "синяя",
+            "translation": "niebieska",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это синяя команда.",
+            "translationPl": "To jest niebieska drużyna."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово полупространство.",
-            "translationPl": "Na lekcji 7 jest słowo „półprzestrzeń”."
+            "answer": "передачу",
+            "translation": "podanie",
+            "textWithGap": "Защитник делает _____.",
+            "fullRu": "Защитник делает передачу.",
+            "translationPl": "Obrońca wykonuje podanie."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово вариативность.",
-            "translationPl": "Na lekcji 7 jest słowo „wariantowość”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово синхронизация.",
-            "translationPl": "Na lekcji 7 jest słowo „synchronizacja”."
-          },
-          {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово рациональность.",
-            "translationPl": "Na lekcji 7 jest słowo „racjonalność”."
-          },
-          {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово устойчивость.",
-            "translationPl": "Na lekcji 7 jest słowo „stabilność”."
-          },
-          {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово модель.",
-            "translationPl": "Na lekcji 7 jest słowo „model”."
-          },
-          {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово анализ.",
-            "translationPl": "Na lekcji 7 jest słowo „analiza”."
-          },
-          {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "На уроке 7 есть слово _____.",
-            "fullRu": "На уроке 7 есть слово эпизод.",
-            "translationPl": "Na lekcji 7 jest słowo „epizod”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 7 _____.",
+            "fullRu": "Текст 7 простой.",
+            "translationPl": "Tekst 7 jest prosty."
           }
         ]
       }
@@ -1159,74 +914,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово манёвр.",
-            "translationPl": "Na lekcji 8 jest słowo „manewr”."
+            "answer": "клуба",
+            "translation": "klubu",
+            "textWithGap": "Сегодня хоккей во дворе _____.",
+            "fullRu": "Сегодня хоккей во дворе клуба.",
+            "translationPl": "Dzisiaj hokej jest na klubowym podwórku."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово траектория.",
-            "translationPl": "Na lekcji 8 jest słowo „trajektoria”."
+            "answer": "белая",
+            "translation": "biała",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это белая команда.",
+            "translationPl": "To jest biała drużyna."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово ориентир.",
-            "translationPl": "Na lekcji 8 jest słowo „punkt odniesienia”."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота.",
+            "fullRu": "Нападающий закрывает ворота.",
+            "translationPl": "Napastnik zamyka bramkę."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово страховка.",
-            "translationPl": "Na lekcji 8 jest słowo „asekuracja”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово подстраховка.",
-            "translationPl": "Na lekcji 8 jest słowo „podwójna asekuracja”."
-          },
-          {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово владение.",
-            "translationPl": "Na lekcji 8 jest słowo „posiadanie”."
-          },
-          {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово продвижение.",
-            "translationPl": "Na lekcji 8 jest słowo „progresja”."
-          },
-          {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово давление.",
-            "translationPl": "Na lekcji 8 jest słowo „presja”."
-          },
-          {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово контроль.",
-            "translationPl": "Na lekcji 8 jest słowo „kontrola”."
-          },
-          {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "На уроке 8 есть слово _____.",
-            "fullRu": "На уроке 8 есть слово ротация.",
-            "translationPl": "Na lekcji 8 jest słowo „rotacja”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 8 _____.",
+            "fullRu": "Текст 8 простой.",
+            "translationPl": "Tekst 8 jest prosty."
           }
         ]
       }
@@ -1312,74 +1032,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "шайба",
+            "answer": "спорта",
+            "translation": "sportu",
+            "textWithGap": "Сегодня хоккей в новом дворце _____.",
+            "fullRu": "Сегодня хоккей в новом дворце спорта.",
+            "translationPl": "Dzisiaj hokej jest w nowym pałacu sportu."
+          },
+          {
+            "answer": "зелёная",
+            "translation": "zielona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это зелёная команда.",
+            "translationPl": "To jest zielona drużyna."
+          },
+          {
+            "answer": "начинает",
+            "translation": "zaczyna",
+            "textWithGap": "Капитан _____ атаку.",
+            "fullRu": "Капитан начинает атаку.",
+            "translationPl": "Kapitan zaczyna atak."
+          },
+          {
+            "answer": "Шайба",
             "translation": "krążek",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово шайба.",
-            "translationPl": "Na lekcji 9 jest słowo „krążek”."
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "ворота",
-            "translation": "bramka",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово ворота.",
-            "translationPl": "Na lekcji 9 jest słowo „bramka”."
-          },
-          {
-            "answer": "судья",
-            "translation": "sędzia",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово судья.",
-            "translationPl": "Na lekcji 9 jest słowo „sędzia”."
-          },
-          {
-            "answer": "тренер",
-            "translation": "trener",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово тренер.",
-            "translationPl": "Na lekcji 9 jest słowo „trener”."
-          },
-          {
-            "answer": "команда",
-            "translation": "drużyna",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово команда.",
-            "translationPl": "Na lekcji 9 jest słowo „drużyna”."
-          },
-          {
-            "answer": "игрок",
-            "translation": "zawodnik",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово игрок.",
-            "translationPl": "Na lekcji 9 jest słowo „zawodnik”."
-          },
-          {
-            "answer": "матч",
-            "translation": "mecz",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово матч.",
-            "translationPl": "Na lekcji 9 jest słowo „mecz”."
-          },
-          {
-            "answer": "период",
-            "translation": "tercja",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово период.",
-            "translationPl": "Na lekcji 9 jest słowo „tercja”."
-          },
-          {
-            "answer": "атака",
-            "translation": "atak",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово атака.",
-            "translationPl": "Na lekcji 9 jest słowo „atak”."
-          },
-          {
-            "answer": "оборона",
-            "translation": "obrona",
-            "textWithGap": "На уроке 9 есть слово _____.",
-            "fullRu": "На уроке 9 есть слово оборона.",
-            "translationPl": "Na lekcji 9 jest słowo „obrona”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 9 _____.",
+            "fullRu": "Текст 9 простой.",
+            "translationPl": "Tekst 9 jest prosty."
           }
         ]
       }
@@ -1465,74 +1150,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лед",
-            "translation": "lód",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово лед.",
-            "translationPl": "Na lekcji 10 jest słowo „lód”."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня хоккей на _____ площадке.",
+            "fullRu": "Сегодня хоккей на тренировочной площадке.",
+            "translationPl": "Dzisiaj hokej jest na lodowisku treningowym."
           },
           {
-            "answer": "клюшка",
-            "translation": "kij",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово клюшка.",
-            "translationPl": "Na lekcji 10 jest słowo „kij”."
+            "answer": "чёрная",
+            "translation": "czarna",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это чёрная команда.",
+            "translationPl": "To jest czarna drużyna."
           },
           {
-            "answer": "конёк",
-            "translation": "łyżwa",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово конёк.",
-            "translationPl": "Na lekcji 10 jest słowo „łyżwa”."
+            "answer": "слушает",
+            "translation": "słucha",
+            "textWithGap": "Молодой игрок _____ тренера.",
+            "fullRu": "Молодой игрок слушает тренера.",
+            "translationPl": "Młody zawodnik słucha trenera."
           },
           {
-            "answer": "шлем",
-            "translation": "kask",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово шлем.",
-            "translationPl": "Na lekcji 10 jest słowo „kask”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "форма",
-            "translation": "strój",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово форма.",
-            "translationPl": "Na lekcji 10 jest słowo „strój”."
-          },
-          {
-            "answer": "свитер",
-            "translation": "koszulka",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово свитер.",
-            "translationPl": "Na lekcji 10 jest słowo „koszulka”."
-          },
-          {
-            "answer": "маска",
-            "translation": "maska",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово маска.",
-            "translationPl": "Na lekcji 10 jest słowo „maska”."
-          },
-          {
-            "answer": "щитки",
-            "translation": "parkany",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово щитки.",
-            "translationPl": "Na lekcji 10 jest słowo „parkany”."
-          },
-          {
-            "answer": "перчатка",
-            "translation": "rękawica",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово перчатка.",
-            "translationPl": "Na lekcji 10 jest słowo „rękawica”."
-          },
-          {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "На уроке 10 есть слово _____.",
-            "fullRu": "На уроке 10 есть слово болельщик.",
-            "translationPl": "Na lekcji 10 jest słowo „kibic”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 10 _____.",
+            "fullRu": "Текст 10 простой.",
+            "translationPl": "Tekst 10 jest prosty."
           }
         ]
       }
@@ -1618,74 +1268,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово трибуна.",
-            "translationPl": "Na lekcji 11 jest słowo „trybuna”."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня хоккей на _____ арене.",
+            "fullRu": "Сегодня хоккей на маленькой арене.",
+            "translationPl": "Dzisiaj hokej jest na małej arenie."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово разминка.",
-            "translationPl": "Na lekcji 11 jest słowo „rozgrzewka”."
+            "answer": "красная",
+            "translation": "czerwona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это красная команда.",
+            "translationPl": "To jest czerwona drużyna."
           },
           {
-            "answer": "сирена",
-            "translation": "syrena",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово сирена.",
-            "translationPl": "Na lekcji 11 jest słowo „syrena”."
+            "answer": "Вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "_____ ловит шайбу.",
+            "fullRu": "Вратарь ловит шайбу.",
+            "translationPl": "Bramkarz łapie krążek."
           },
           {
-            "answer": "табло",
-            "translation": "tablica wyników",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово табло.",
-            "translationPl": "Na lekcji 11 jest słowo „tablica wyników”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "счёт",
-            "translation": "wynik",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово счёт.",
-            "translationPl": "Na lekcji 11 jest słowo „wynik”."
-          },
-          {
-            "answer": "победа",
-            "translation": "zwycięstwo",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово победа.",
-            "translationPl": "Na lekcji 11 jest słowo „zwycięstwo”."
-          },
-          {
-            "answer": "поражение",
-            "translation": "porażka",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово поражение.",
-            "translationPl": "Na lekcji 11 jest słowo „porażka”."
-          },
-          {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово турнир.",
-            "translationPl": "Na lekcji 11 jest słowo „turniej”."
-          },
-          {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово финал.",
-            "translationPl": "Na lekcji 11 jest słowo „finał”."
-          },
-          {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "На уроке 11 есть слово _____.",
-            "fullRu": "На уроке 11 есть слово форчекинг.",
-            "translationPl": "Na lekcji 11 jest słowo „forechecking”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 11 _____.",
+            "fullRu": "Текст 11 простой.",
+            "translationPl": "Tekst 11 jest prosty."
           }
         ]
       }
@@ -1771,74 +1386,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово бэкчекинг.",
-            "translationPl": "Na lekcji 12 jest słowo „backchecking”."
+            "answer": "школьном",
+            "translation": "szkolnym",
+            "textWithGap": "Сегодня хоккей на _____ льду.",
+            "fullRu": "Сегодня хоккей на школьном льду.",
+            "translationPl": "Dzisiaj hokej jest na szkolnym lodzie."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово вбрасывание.",
-            "translationPl": "Na lekcji 12 jest słowo „wznowienie”."
+            "answer": "синяя",
+            "translation": "niebieska",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это синяя команда.",
+            "translationPl": "To jest niebieska drużyna."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово добивание.",
-            "translationPl": "Na lekcji 12 jest słowo „dobitka”."
+            "answer": "передачу",
+            "translation": "podanie",
+            "textWithGap": "Защитник делает _____.",
+            "fullRu": "Защитник делает передачу.",
+            "translationPl": "Obrońca wykonuje podanie."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово отскок.",
-            "translationPl": "Na lekcji 12 jest słowo „odbicie”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово пятак.",
-            "translationPl": "Na lekcji 12 jest słowo „pole bramkowe”."
-          },
-          {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово борт.",
-            "translationPl": "Na lekcji 12 jest słowo „banda”."
-          },
-          {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово звено.",
-            "translationPl": "Na lekcji 12 jest słowo „formacja”."
-          },
-          {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово раскатка.",
-            "translationPl": "Na lekcji 12 jest słowo „rozjazd”."
-          },
-          {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово удаление.",
-            "translationPl": "Na lekcji 12 jest słowo „kara”."
-          },
-          {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "На уроке 12 есть слово _____.",
-            "fullRu": "На уроке 12 есть слово силовой.",
-            "translationPl": "Na lekcji 12 jest słowo „gra ciałem”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 12 _____.",
+            "fullRu": "Текст 12 простой.",
+            "translationPl": "Tekst 12 jest prosty."
           }
         ]
       }
@@ -1924,74 +1504,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово перехват.",
-            "translationPl": "Na lekcji 13 jest słowo „przechwyt”."
+            "answer": "клуба",
+            "translation": "klubu",
+            "textWithGap": "Сегодня хоккей во дворе _____.",
+            "fullRu": "Сегодня хоккей во дворе клуба.",
+            "translationPl": "Dzisiaj hokej jest na klubowym podwórku."
           },
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово контратака.",
-            "translationPl": "Na lekcji 13 jest słowo „kontratak”."
+            "answer": "белая",
+            "translation": "biała",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это белая команда.",
+            "translationPl": "To jest biała drużyna."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово розыгрыш.",
-            "translationPl": "Na lekcji 13 jest słowo „rozegranie”."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота.",
+            "fullRu": "Нападающий закрывает ворота.",
+            "translationPl": "Napastnik zamyka bramkę."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово диагональ.",
-            "translationPl": "Na lekcji 13 jest słowo „diagonala”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово фланг.",
-            "translationPl": "Na lekcji 13 jest słowo „flanka”."
-          },
-          {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово нейтральный.",
-            "translationPl": "Na lekcji 13 jest słowo „neutralny”."
-          },
-          {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово позиционный.",
-            "translationPl": "Na lekcji 13 jest słowo „pozycyjny”."
-          },
-          {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово прессинг.",
-            "translationPl": "Na lekcji 13 jest słowo „pressing”."
-          },
-          {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово темп.",
-            "translationPl": "Na lekcji 13 jest słowo „tempo”."
-          },
-          {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "На уроке 13 есть слово _____.",
-            "fullRu": "На уроке 13 есть слово ритм.",
-            "translationPl": "Na lekcji 13 jest słowo „rytm”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 13 _____.",
+            "fullRu": "Текст 13 простой.",
+            "translationPl": "Tekst 13 jest prosty."
           }
         ]
       }
@@ -2077,74 +1622,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово баланс.",
-            "translationPl": "Na lekcji 14 jest słowo „balans”."
+            "answer": "спорта",
+            "translation": "sportu",
+            "textWithGap": "Сегодня хоккей в новом дворце _____.",
+            "fullRu": "Сегодня хоккей в новом дворце спорта.",
+            "translationPl": "Dzisiaj hokej jest w nowym pałacu sportu."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово компактность.",
-            "translationPl": "Na lekcji 14 jest słowo „kompaktowość”."
+            "answer": "зелёная",
+            "translation": "zielona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это зелёная команда.",
+            "translationPl": "To jest zielona drużyna."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово интенсивность.",
-            "translationPl": "Na lekcji 14 jest słowo „intensywność”."
+            "answer": "начинает",
+            "translation": "zaczyna",
+            "textWithGap": "Капитан _____ атаку.",
+            "fullRu": "Капитан начинает атаку.",
+            "translationPl": "Kapitan zaczyna atak."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово структура.",
-            "translationPl": "Na lekcji 14 jest słowo „struktura”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово реализация.",
-            "translationPl": "Na lekcji 14 jest słowo „skuteczność”."
-          },
-          {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово дисциплина.",
-            "translationPl": "Na lekcji 14 jest słowo „dyscyplina”."
-          },
-          {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово инициатива.",
-            "translationPl": "Na lekcji 14 jest słowo „inicjatywa”."
-          },
-          {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово адаптация.",
-            "translationPl": "Na lekcji 14 jest słowo „adaptacja”."
-          },
-          {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово микромомент.",
-            "translationPl": "Na lekcji 14 jest słowo „mikromoment”."
-          },
-          {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "На уроке 14 есть слово _____.",
-            "fullRu": "На уроке 14 есть слово асимметрия.",
-            "translationPl": "Na lekcji 14 jest słowo „asymetria”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 14 _____.",
+            "fullRu": "Текст 14 простой.",
+            "translationPl": "Tekst 14 jest prosty."
           }
         ]
       }
@@ -2230,74 +1740,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово транзиция.",
-            "translationPl": "Na lekcji 15 jest słowo „tranzycja”."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня хоккей на _____ площадке.",
+            "fullRu": "Сегодня хоккей на тренировочной площадке.",
+            "translationPl": "Dzisiaj hokej jest na lodowisku treningowym."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово перегруз.",
-            "translationPl": "Na lekcji 15 jest słowo „przeciążenie”."
+            "answer": "чёрная",
+            "translation": "czarna",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это чёрная команда.",
+            "translationPl": "To jest czarna drużyna."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово полупространство.",
-            "translationPl": "Na lekcji 15 jest słowo „półprzestrzeń”."
+            "answer": "слушает",
+            "translation": "słucha",
+            "textWithGap": "Молодой игрок _____ тренера.",
+            "fullRu": "Молодой игрок слушает тренера.",
+            "translationPl": "Młody zawodnik słucha trenera."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово вариативность.",
-            "translationPl": "Na lekcji 15 jest słowo „wariantowość”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово синхронизация.",
-            "translationPl": "Na lekcji 15 jest słowo „synchronizacja”."
-          },
-          {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово рациональность.",
-            "translationPl": "Na lekcji 15 jest słowo „racjonalność”."
-          },
-          {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово устойчивость.",
-            "translationPl": "Na lekcji 15 jest słowo „stabilność”."
-          },
-          {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово модель.",
-            "translationPl": "Na lekcji 15 jest słowo „model”."
-          },
-          {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово анализ.",
-            "translationPl": "Na lekcji 15 jest słowo „analiza”."
-          },
-          {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "На уроке 15 есть слово _____.",
-            "fullRu": "На уроке 15 есть слово эпизод.",
-            "translationPl": "Na lekcji 15 jest słowo „epizod”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 15 _____.",
+            "fullRu": "Текст 15 простой.",
+            "translationPl": "Tekst 15 jest prosty."
           }
         ]
       }
@@ -2383,74 +1858,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово манёвр.",
-            "translationPl": "Na lekcji 16 jest słowo „manewr”."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня хоккей на _____ арене.",
+            "fullRu": "Сегодня хоккей на маленькой арене.",
+            "translationPl": "Dzisiaj hokej jest na małej arenie."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово траектория.",
-            "translationPl": "Na lekcji 16 jest słowo „trajektoria”."
+            "answer": "красная",
+            "translation": "czerwona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это красная команда.",
+            "translationPl": "To jest czerwona drużyna."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово ориентир.",
-            "translationPl": "Na lekcji 16 jest słowo „punkt odniesienia”."
+            "answer": "Вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "_____ ловит шайбу.",
+            "fullRu": "Вратарь ловит шайбу.",
+            "translationPl": "Bramkarz łapie krążek."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово страховка.",
-            "translationPl": "Na lekcji 16 jest słowo „asekuracja”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово подстраховка.",
-            "translationPl": "Na lekcji 16 jest słowo „podwójna asekuracja”."
-          },
-          {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово владение.",
-            "translationPl": "Na lekcji 16 jest słowo „posiadanie”."
-          },
-          {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово продвижение.",
-            "translationPl": "Na lekcji 16 jest słowo „progresja”."
-          },
-          {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово давление.",
-            "translationPl": "Na lekcji 16 jest słowo „presja”."
-          },
-          {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово контроль.",
-            "translationPl": "Na lekcji 16 jest słowo „kontrola”."
-          },
-          {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "На уроке 16 есть слово _____.",
-            "fullRu": "На уроке 16 есть слово ротация.",
-            "translationPl": "Na lekcji 16 jest słowo „rotacja”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 16 _____.",
+            "fullRu": "Текст 16 простой.",
+            "translationPl": "Tekst 16 jest prosty."
           }
         ]
       }
@@ -2536,74 +1976,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "шайба",
+            "answer": "школьном",
+            "translation": "szkolnym",
+            "textWithGap": "Сегодня хоккей на _____ льду.",
+            "fullRu": "Сегодня хоккей на школьном льду.",
+            "translationPl": "Dzisiaj hokej jest na szkolnym lodzie."
+          },
+          {
+            "answer": "синяя",
+            "translation": "niebieska",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это синяя команда.",
+            "translationPl": "To jest niebieska drużyna."
+          },
+          {
+            "answer": "передачу",
+            "translation": "podanie",
+            "textWithGap": "Защитник делает _____.",
+            "fullRu": "Защитник делает передачу.",
+            "translationPl": "Obrońca wykonuje podanie."
+          },
+          {
+            "answer": "Шайба",
             "translation": "krążek",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово шайба.",
-            "translationPl": "Na lekcji 17 jest słowo „krążek”."
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "ворота",
-            "translation": "bramka",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово ворота.",
-            "translationPl": "Na lekcji 17 jest słowo „bramka”."
-          },
-          {
-            "answer": "судья",
-            "translation": "sędzia",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово судья.",
-            "translationPl": "Na lekcji 17 jest słowo „sędzia”."
-          },
-          {
-            "answer": "тренер",
-            "translation": "trener",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово тренер.",
-            "translationPl": "Na lekcji 17 jest słowo „trener”."
-          },
-          {
-            "answer": "команда",
-            "translation": "drużyna",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово команда.",
-            "translationPl": "Na lekcji 17 jest słowo „drużyna”."
-          },
-          {
-            "answer": "игрок",
-            "translation": "zawodnik",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово игрок.",
-            "translationPl": "Na lekcji 17 jest słowo „zawodnik”."
-          },
-          {
-            "answer": "матч",
-            "translation": "mecz",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово матч.",
-            "translationPl": "Na lekcji 17 jest słowo „mecz”."
-          },
-          {
-            "answer": "период",
-            "translation": "tercja",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово период.",
-            "translationPl": "Na lekcji 17 jest słowo „tercja”."
-          },
-          {
-            "answer": "атака",
-            "translation": "atak",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово атака.",
-            "translationPl": "Na lekcji 17 jest słowo „atak”."
-          },
-          {
-            "answer": "оборона",
-            "translation": "obrona",
-            "textWithGap": "На уроке 17 есть слово _____.",
-            "fullRu": "На уроке 17 есть слово оборона.",
-            "translationPl": "Na lekcji 17 jest słowo „obrona”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 17 _____.",
+            "fullRu": "Текст 17 простой.",
+            "translationPl": "Tekst 17 jest prosty."
           }
         ]
       }
@@ -2689,74 +2094,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лед",
-            "translation": "lód",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово лед.",
-            "translationPl": "Na lekcji 18 jest słowo „lód”."
+            "answer": "клуба",
+            "translation": "klubu",
+            "textWithGap": "Сегодня хоккей во дворе _____.",
+            "fullRu": "Сегодня хоккей во дворе клуба.",
+            "translationPl": "Dzisiaj hokej jest na klubowym podwórku."
           },
           {
-            "answer": "клюшка",
-            "translation": "kij",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово клюшка.",
-            "translationPl": "Na lekcji 18 jest słowo „kij”."
+            "answer": "белая",
+            "translation": "biała",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это белая команда.",
+            "translationPl": "To jest biała drużyna."
           },
           {
-            "answer": "конёк",
-            "translation": "łyżwa",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово конёк.",
-            "translationPl": "Na lekcji 18 jest słowo „łyżwa”."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота.",
+            "fullRu": "Нападающий закрывает ворота.",
+            "translationPl": "Napastnik zamyka bramkę."
           },
           {
-            "answer": "шлем",
-            "translation": "kask",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово шлем.",
-            "translationPl": "Na lekcji 18 jest słowo „kask”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "форма",
-            "translation": "strój",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово форма.",
-            "translationPl": "Na lekcji 18 jest słowo „strój”."
-          },
-          {
-            "answer": "свитер",
-            "translation": "koszulka",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово свитер.",
-            "translationPl": "Na lekcji 18 jest słowo „koszulka”."
-          },
-          {
-            "answer": "маска",
-            "translation": "maska",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово маска.",
-            "translationPl": "Na lekcji 18 jest słowo „maska”."
-          },
-          {
-            "answer": "щитки",
-            "translation": "parkany",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово щитки.",
-            "translationPl": "Na lekcji 18 jest słowo „parkany”."
-          },
-          {
-            "answer": "перчатка",
-            "translation": "rękawica",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово перчатка.",
-            "translationPl": "Na lekcji 18 jest słowo „rękawica”."
-          },
-          {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "На уроке 18 есть слово _____.",
-            "fullRu": "На уроке 18 есть слово болельщик.",
-            "translationPl": "Na lekcji 18 jest słowo „kibic”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 18 _____.",
+            "fullRu": "Текст 18 простой.",
+            "translationPl": "Tekst 18 jest prosty."
           }
         ]
       }
@@ -2842,74 +2212,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово трибуна.",
-            "translationPl": "Na lekcji 19 jest słowo „trybuna”."
+            "answer": "спорта",
+            "translation": "sportu",
+            "textWithGap": "Сегодня хоккей в новом дворце _____.",
+            "fullRu": "Сегодня хоккей в новом дворце спорта.",
+            "translationPl": "Dzisiaj hokej jest w nowym pałacu sportu."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово разминка.",
-            "translationPl": "Na lekcji 19 jest słowo „rozgrzewka”."
+            "answer": "зелёная",
+            "translation": "zielona",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это зелёная команда.",
+            "translationPl": "To jest zielona drużyna."
           },
           {
-            "answer": "сирена",
-            "translation": "syrena",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово сирена.",
-            "translationPl": "Na lekcji 19 jest słowo „syrena”."
+            "answer": "начинает",
+            "translation": "zaczyna",
+            "textWithGap": "Капитан _____ атаку.",
+            "fullRu": "Капитан начинает атаку.",
+            "translationPl": "Kapitan zaczyna atak."
           },
           {
-            "answer": "табло",
-            "translation": "tablica wyników",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово табло.",
-            "translationPl": "Na lekcji 19 jest słowo „tablica wyników”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "счёт",
-            "translation": "wynik",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово счёт.",
-            "translationPl": "Na lekcji 19 jest słowo „wynik”."
-          },
-          {
-            "answer": "победа",
-            "translation": "zwycięstwo",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово победа.",
-            "translationPl": "Na lekcji 19 jest słowo „zwycięstwo”."
-          },
-          {
-            "answer": "поражение",
-            "translation": "porażka",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово поражение.",
-            "translationPl": "Na lekcji 19 jest słowo „porażka”."
-          },
-          {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово турнир.",
-            "translationPl": "Na lekcji 19 jest słowo „turniej”."
-          },
-          {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово финал.",
-            "translationPl": "Na lekcji 19 jest słowo „finał”."
-          },
-          {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "На уроке 19 есть слово _____.",
-            "fullRu": "На уроке 19 есть слово форчекинг.",
-            "translationPl": "Na lekcji 19 jest słowo „forechecking”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 19 _____.",
+            "fullRu": "Текст 19 простой.",
+            "translationPl": "Tekst 19 jest prosty."
           }
         ]
       }
@@ -2995,74 +2330,39 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово бэкчекинг.",
-            "translationPl": "Na lekcji 20 jest słowo „backchecking”."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня хоккей на _____ площадке.",
+            "fullRu": "Сегодня хоккей на тренировочной площадке.",
+            "translationPl": "Dzisiaj hokej jest na lodowisku treningowym."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово вбрасывание.",
-            "translationPl": "Na lekcji 20 jest słowo „wznowienie”."
+            "answer": "чёрная",
+            "translation": "czarna",
+            "textWithGap": "Это _____ команда.",
+            "fullRu": "Это чёрная команда.",
+            "translationPl": "To jest czarna drużyna."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово добивание.",
-            "translationPl": "Na lekcji 20 jest słowo „dobitka”."
+            "answer": "слушает",
+            "translation": "słucha",
+            "textWithGap": "Молодой игрок _____ тренера.",
+            "fullRu": "Молодой игрок слушает тренера.",
+            "translationPl": "Młody zawodnik słucha trenera."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово отскок.",
-            "translationPl": "Na lekcji 20 jest słowo „odbicie”."
+            "answer": "Шайба",
+            "translation": "krążek",
+            "textWithGap": "_____ на льду.",
+            "fullRu": "Шайба на льду.",
+            "translationPl": "Krążek jest na lodzie."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово пятак.",
-            "translationPl": "Na lekcji 20 jest słowo „pole bramkowe”."
-          },
-          {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово борт.",
-            "translationPl": "Na lekcji 20 jest słowo „banda”."
-          },
-          {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово звено.",
-            "translationPl": "Na lekcji 20 jest słowo „formacja”."
-          },
-          {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово раскатка.",
-            "translationPl": "Na lekcji 20 jest słowo „rozjazd”."
-          },
-          {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово удаление.",
-            "translationPl": "Na lekcji 20 jest słowo „kara”."
-          },
-          {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "На уроке 20 есть слово _____.",
-            "fullRu": "На уроке 20 есть слово силовой.",
-            "translationPl": "Na lekcji 20 jest słowo „gra ciałem”."
+            "answer": "простой",
+            "translation": "prosty",
+            "textWithGap": "Текст 20 _____.",
+            "fullRu": "Текст 20 простой.",
+            "translationPl": "Tekst 20 jest prosty."
           }
         ]
       }
@@ -3160,74 +2460,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово партнёр после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „partner” po krótkim przykładzie."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня на _____ арене проходит семейный матч.",
+            "fullRu": "Сегодня на маленькой арене проходит семейный матч.",
+            "translationPl": "Dzisiaj na małej arenie odbywa się rodzinny mecz."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово соперник после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „przeciwnik” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Красная команда начинает игру _____.",
+            "fullRu": "Красная команда начинает игру спокойно.",
+            "translationPl": "Czerwona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово хозяева после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „gospodarze” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Вратарь ловит шайбу и смотрит на _____.",
+            "fullRu": "Вратарь ловит шайбу и смотрит на партнёров.",
+            "translationPl": "Bramkarz łapie krążek i patrzy na partnerów."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово гости после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „goście” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово раздевалка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „szatnia” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "овертайм",
-            "translation": "dogrywka",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово овертайм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „dogrywka” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "буллит",
-            "translation": "rzut karny",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово буллит после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „rzut karny” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово вбрасывание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „wznowienie” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово добивание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „dobitka” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В хоккейном тексте номер 1 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 1 мы повторяем слово отскок после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 1 powtarzamy słowo „odbicie” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 1.",
+            "fullRu": "После игры все обсуждают тему 1.",
+            "translationPl": "Po grze wszyscy omawiają temat 1."
           }
         ]
       }
@@ -3323,74 +2623,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово пятак после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „pole bramkowe” po krótkim przykładzie."
+            "answer": "тренировка",
+            "translation": "trening",
+            "textWithGap": "Сегодня на школьном льду проходит открытая _____.",
+            "fullRu": "Сегодня на школьном льду проходит открытая тренировка.",
+            "translationPl": "Dzisiaj na szkolnym lodzie odbywa się otwarty trening."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово борт после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „banda” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Синяя команда начинает игру _____.",
+            "fullRu": "Синяя команда начинает игру спокойно.",
+            "translationPl": "Niebieska drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово звено после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „formacja” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Защитник делает передачу и смотрит на _____.",
+            "fullRu": "Защитник делает передачу и смотрит на партнёров.",
+            "translationPl": "Obrońca wykonuje podanie i patrzy na partnerów."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово раскатка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „rozjazd” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово удаление после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „kara” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово перехват после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „przechwyt” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово контратака после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „kontratak” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово серия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „seria” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово форчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „forechecking” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В хоккейном тексте номер 2 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 2 мы повторяем слово бэкчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 2 powtarzamy słowo „backchecking” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 2.",
+            "fullRu": "После игры все обсуждают тему 2.",
+            "translationPl": "Po grze wszyscy omawiają temat 2."
           }
         ]
       }
@@ -3486,74 +2786,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово силовой после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „gra ciałem” po krótkim przykładzie."
+            "answer": "проходит",
+            "translation": "odbywa się",
+            "textWithGap": "Сегодня во дворе клуба _____ игра юниоров.",
+            "fullRu": "Сегодня во дворе клуба проходит игра юниоров.",
+            "translationPl": "Dzisiaj na klubowym podwórku odbywa się gra juniorów."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово розыгрыш после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „rozegranie” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Белая команда начинает игру _____.",
+            "fullRu": "Белая команда начинает игру спокойно.",
+            "translationPl": "Biała drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово диагональ после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „diagonala” po krótkim przykładzie."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота и смотрит на партнёров.",
+            "fullRu": "Нападающий закрывает ворота и смотрит на партнёров.",
+            "translationPl": "Napastnik zamyka bramkę i patrzy na partnerów."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово фланг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „flanka” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово нейтральный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „neutralny” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово позиционный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „pozycyjny” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово прессинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „pressing” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово темп после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „tempo” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово ритм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „rytm” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "В хоккейном тексте номер 3 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 3 мы повторяем слово баланс после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 3 powtarzamy słowo „balans” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 3.",
+            "fullRu": "После игры все обсуждают тему 3.",
+            "translationPl": "Po grze wszyscy omawiają temat 3."
           }
         ]
       }
@@ -3649,74 +2949,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово компактность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „kompaktowość” po krótkim przykładzie."
+            "answer": "болельщиков",
+            "translation": "kibiców",
+            "textWithGap": "Сегодня в новом дворце спорта проходит вечер _____.",
+            "fullRu": "Сегодня в новом дворце спорта проходит вечер болельщиков.",
+            "translationPl": "Dzisiaj w nowym pałacu sportu odbywa się wieczór kibiców."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово интенсивность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „intensywność” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Зелёная команда начинает игру _____.",
+            "fullRu": "Зелёная команда начинает игру спокойно.",
+            "translationPl": "Zielona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово структура после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „struktura” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Капитан начинает атаку и смотрит на _____.",
+            "fullRu": "Капитан начинает атаку и смотрит на партнёров.",
+            "translationPl": "Kapitan zaczyna atak i patrzy na partnerów."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово реализация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „skuteczność” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово дисциплина после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „dyscyplina” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово инициатива после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „inicjatywa” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово адаптация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „adaptacja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово микромомент после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „mikromoment” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово асимметрия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „asymetria” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В хоккейном тексте номер 4 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 4 мы повторяем слово транзиция после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 4 powtarzamy słowo „tranzycja” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 4.",
+            "fullRu": "После игры все обсуждают тему 4.",
+            "translationPl": "Po grze wszyscy omawiają temat 4."
           }
         ]
       }
@@ -3812,74 +3112,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово перегруз после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „przeciążenie” po krótkim przykładzie."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня на _____ площадке проходит первый турнир.",
+            "fullRu": "Сегодня на тренировочной площадке проходит первый турнир.",
+            "translationPl": "Dzisiaj na lodowisku treningowym odbywa się pierwszy turniej."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово полупространство после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „półprzestrzeń” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Чёрная команда начинает игру _____.",
+            "fullRu": "Чёрная команда начинает игру спокойно.",
+            "translationPl": "Czarna drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово вариативность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „wariantowość” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Молодой игрок слушает тренера и смотрит на _____.",
+            "fullRu": "Молодой игрок слушает тренера и смотрит на партнёров.",
+            "translationPl": "Młody zawodnik słucha trenera i patrzy na partnerów."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово синхронизация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „synchronizacja” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово рациональность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „racjonalność” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово устойчивость после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „stabilność” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово модель после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „model” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово анализ после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „analiza” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово эпизод после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „epizod” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "В хоккейном тексте номер 5 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 5 мы повторяем слово манёвр после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 5 powtarzamy słowo „manewr” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 5.",
+            "fullRu": "После игры все обсуждают тему 5.",
+            "translationPl": "Po grze wszyscy omawiają temat 5."
           }
         ]
       }
@@ -3975,74 +3275,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово траектория после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „trajektoria” po krótkim przykładzie."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня на _____ арене проходит ледовый урок.",
+            "fullRu": "Сегодня на маленькой арене проходит ледовый урок.",
+            "translationPl": "Dzisiaj na małej arenie odbywa się lekcja na lodzie."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово ориентир после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „punkt odniesienia” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Красная команда начинает игру _____.",
+            "fullRu": "Красная команда начинает игру спокойно.",
+            "translationPl": "Czerwona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово страховка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „asekuracja” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Вратарь ловит шайбу и смотрит на _____.",
+            "fullRu": "Вратарь ловит шайбу и смотрит на партнёров.",
+            "translationPl": "Bramkarz łapie krążek i patrzy na partnerów."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово подстраховка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „podwójna asekuracja” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово владение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „posiadanie” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово продвижение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „progresja” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово давление после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „presja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово контроль после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „kontrola” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово ротация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „rotacja” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "В хоккейном тексте номер 6 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 6 мы повторяем слово перевод после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 6 powtarzamy słowo „przeniesienie gry” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 6.",
+            "fullRu": "После игры все обсуждают тему 6.",
+            "translationPl": "Po grze wszyscy omawiają temat 6."
           }
         ]
       }
@@ -4138,74 +3438,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово сужение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „zwężenie” po krótkim przykładzie."
+            "answer": "командная",
+            "translation": "zespołowa",
+            "textWithGap": "Сегодня на школьном льду проходит _____ поездка.",
+            "fullRu": "Сегодня на школьном льду проходит командная поездка.",
+            "translationPl": "Dzisiaj na szkolnym lodzie odbywa się wyjazd drużyny."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово растяжение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „rozciągnięcie” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Синяя команда начинает игру _____.",
+            "fullRu": "Синяя команда начинает игру спокойно.",
+            "translationPl": "Niebieska drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово пауза после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „pauza” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Защитник делает передачу и смотрит на _____.",
+            "fullRu": "Защитник делает передачу и смотрит на партнёров.",
+            "translationPl": "Obrońca wykonuje podanie i patrzy na partnerów."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово ускорение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „przyspieszenie” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово усталость после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „zmęczenie” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово концентрация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „koncentracja” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово решение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „decyzja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово схема после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „schemat” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово комбинация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „kombinacja” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "В хоккейном тексте номер 7 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 7 мы повторяем слово момент после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 7 powtarzamy słowo „sytuacja” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 7.",
+            "fullRu": "После игры все обсуждают тему 7.",
+            "translationPl": "Po grze wszyscy omawiają temat 7."
           }
         ]
       }
@@ -4301,74 +3601,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово коридор после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „korytarz” po krótkim przykładzie."
+            "answer": "домашняя",
+            "translation": "domowa",
+            "textWithGap": "Сегодня во дворе клуба проходит _____ серия.",
+            "fullRu": "Сегодня во дворе клуба проходит домашняя серия.",
+            "translationPl": "Dzisiaj na klubowym podwórku odbywa się seria domowa."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово угол после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „kąt” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Белая команда начинает игру _____.",
+            "fullRu": "Белая команда начинает игру спокойно.",
+            "translationPl": "Biała drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово шанс после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „szansa” po krótkim przykładzie."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота и смотрит на партнёров.",
+            "fullRu": "Нападающий закрывает ворота и смотрит на партнёров.",
+            "translationPl": "Napastnik zamyka bramkę i patrzy na partnerów."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово турнир после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „turniej” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово финал после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „finał” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово плей-офф после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „play-off” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово состав после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „skład” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово лидер после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „lider” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово новичок после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „debiutant” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "В хоккейном тексте номер 8 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 8 мы повторяем слово болельщик после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 8 powtarzamy słowo „kibic” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 8.",
+            "fullRu": "После игры все обсуждают тему 8.",
+            "translationPl": "Po grze wszyscy omawiają temat 8."
           }
         ]
       }
@@ -4464,74 +3764,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово партнёр после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „partner” po krótkim przykładzie."
+            "answer": "школьная",
+            "translation": "szkolna",
+            "textWithGap": "Сегодня в новом дворце спорта проходит _____ команда.",
+            "fullRu": "Сегодня в новом дворце спорта проходит школьная команда.",
+            "translationPl": "Dzisiaj w nowym pałacu sportu odbywa się drużyna szkolna."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово соперник после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „przeciwnik” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Зелёная команда начинает игру _____.",
+            "fullRu": "Зелёная команда начинает игру спокойно.",
+            "translationPl": "Zielona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово хозяева после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „gospodarze” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Капитан начинает атаку и смотрит на _____.",
+            "fullRu": "Капитан начинает атаку и смотрит на партнёров.",
+            "translationPl": "Kapitan zaczyna atak i patrzy na partnerów."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово гости после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „goście” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово раздевалка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „szatnia” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "овертайм",
-            "translation": "dogrywka",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово овертайм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „dogrywka” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "буллит",
-            "translation": "rzut karny",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово буллит после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „rzut karny” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово вбрасывание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „wznowienie” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово добивание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „dobitka” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В хоккейном тексте номер 9 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 9 мы повторяем слово отскок после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 9 powtarzamy słowo „odbicie” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 9.",
+            "fullRu": "После игры все обсуждают тему 9.",
+            "translationPl": "Po grze wszyscy omawiają temat 9."
           }
         ]
       }
@@ -4627,74 +3927,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово пятак после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „pole bramkowe” po krótkim przykładzie."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня на _____ площадке проходит городская арена.",
+            "fullRu": "Сегодня на тренировочной площадке проходит городская арена.",
+            "translationPl": "Dzisiaj na lodowisku treningowym odbywa się miejska arena."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово борт после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „banda” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Чёрная команда начинает игру _____.",
+            "fullRu": "Чёрная команда начинает игру спокойно.",
+            "translationPl": "Czarna drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово звено после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „formacja” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Молодой игрок слушает тренера и смотрит на _____.",
+            "fullRu": "Молодой игрок слушает тренера и смотрит на партнёров.",
+            "translationPl": "Młody zawodnik słucha trenera i patrzy na partnerów."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово раскатка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „rozjazd” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово удаление после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „kara” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово перехват после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „przechwyt” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово контратака после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „kontratak” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово серия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „seria” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово форчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „forechecking” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В хоккейном тексте номер 10 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 10 мы повторяем слово бэкчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 10 powtarzamy słowo „backchecking” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 10.",
+            "fullRu": "После игры все обсуждают тему 10.",
+            "translationPl": "Po grze wszyscy omawiają temat 10."
           }
         ]
       }
@@ -4790,74 +4090,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово силовой после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „gra ciałem” po krótkim przykładzie."
+            "answer": "вратарский",
+            "translation": "bramkarski",
+            "textWithGap": "Сегодня на маленькой арене проходит _____ день.",
+            "fullRu": "Сегодня на маленькой арене проходит вратарский день.",
+            "translationPl": "Dzisiaj na małej arenie odbywa się dzień bramkarza."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово розыгрыш после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „rozegranie” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Красная команда начинает игру _____.",
+            "fullRu": "Красная команда начинает игру спокойно.",
+            "translationPl": "Czerwona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово диагональ после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „diagonala” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Вратарь ловит шайбу и смотрит на _____.",
+            "fullRu": "Вратарь ловит шайбу и смотрит на партнёров.",
+            "translationPl": "Bramkarz łapie krążek i patrzy na partnerów."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово фланг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „flanka” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово нейтральный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „neutralny” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово позиционный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „pozycyjny” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово прессинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „pressing” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово темп после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „tempo” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово ритм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „rytm” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "В хоккейном тексте номер 11 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 11 мы повторяем слово баланс после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 11 powtarzamy słowo „balans” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 11.",
+            "fullRu": "После игры все обсуждают тему 11.",
+            "translationPl": "Po grze wszyscy omawiają temat 11."
           }
         ]
       }
@@ -4953,74 +4253,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово компактность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „kompaktowość” po krótkim przykładzie."
+            "answer": "проходит",
+            "translation": "odbywa się",
+            "textWithGap": "Сегодня на школьном льду _____ новая пятёрка.",
+            "fullRu": "Сегодня на школьном льду проходит новая пятёрка.",
+            "translationPl": "Dzisiaj na szkolnym lodzie odbywa się nowa piątka."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово интенсивность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „intensywność” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Синяя команда начинает игру _____.",
+            "fullRu": "Синяя команда начинает игру спокойно.",
+            "translationPl": "Niebieska drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово структура после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „struktura” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Защитник делает передачу и смотрит на _____.",
+            "fullRu": "Защитник делает передачу и смотрит на партнёров.",
+            "translationPl": "Obrońca wykonuje podanie i patrzy na partnerów."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово реализация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „skuteczność” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово дисциплина после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „dyscyplina” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово инициатива после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „inicjatywa” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово адаптация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „adaptacja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово микромомент после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „mikromoment” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово асимметрия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „asymetria” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В хоккейном тексте номер 12 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 12 мы повторяем слово транзиция после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 12 powtarzamy słowo „tranzycja” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 12.",
+            "fullRu": "После игры все обсуждают тему 12.",
+            "translationPl": "Po grze wszyscy omawiają temat 12."
           }
         ]
       }
@@ -5116,74 +4416,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово перегруз после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „przeciążenie” po krótkim przykładzie."
+            "answer": "скорость",
+            "translation": "szybkość",
+            "textWithGap": "Сегодня во дворе клуба проходит игра на _____.",
+            "fullRu": "Сегодня во дворе клуба проходит игра на скорость.",
+            "translationPl": "Dzisiaj na klubowym podwórku odbywa się gra na szybkość."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово полупространство после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „półprzestrzeń” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Белая команда начинает игру _____.",
+            "fullRu": "Белая команда начинает игру спокойно.",
+            "translationPl": "Biała drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово вариативность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „wariantowość” po krótkim przykładzie."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота и смотрит на партнёров.",
+            "fullRu": "Нападающий закрывает ворота и смотрит на партнёров.",
+            "translationPl": "Napastnik zamyka bramkę i patrzy na partnerów."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово синхронизация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „synchronizacja” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово рациональность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „racjonalność” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово устойчивость после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „stabilność” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово модель после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „model” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово анализ после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „analiza” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово эпизод после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „epizod” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "В хоккейном тексте номер 13 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 13 мы повторяем слово манёвр после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 13 powtarzamy słowo „manewr” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 13.",
+            "fullRu": "После игры все обсуждают тему 13.",
+            "translationPl": "Po grze wszyscy omawiają temat 13."
           }
         ]
       }
@@ -5279,74 +4579,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово траектория после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „trajektoria” po krótkim przykładzie."
+            "answer": "капитана",
+            "translation": "kapitana",
+            "textWithGap": "Сегодня в новом дворце спорта проходит день _____.",
+            "fullRu": "Сегодня в новом дворце спорта проходит день капитана.",
+            "translationPl": "Dzisiaj w nowym pałacu sportu odbywa się dzień kapitana."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово ориентир после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „punkt odniesienia” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Зелёная команда начинает игру _____.",
+            "fullRu": "Зелёная команда начинает игру спокойно.",
+            "translationPl": "Zielona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово страховка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „asekuracja” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Капитан начинает атаку и смотрит на _____.",
+            "fullRu": "Капитан начинает атаку и смотрит на партнёров.",
+            "translationPl": "Kapitan zaczyna atak i patrzy na partnerów."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово подстраховка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „podwójna asekuracja” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово владение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „posiadanie” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово продвижение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „progresja” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово давление после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „presja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово контроль после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „kontrola” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово ротация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „rotacja” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "В хоккейном тексте номер 14 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 14 мы повторяем слово перевод после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 14 powtarzamy słowo „przeniesienie gry” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 14.",
+            "fullRu": "После игры все обсуждают тему 14.",
+            "translationPl": "Po grze wszyscy omawiają temat 14."
           }
         ]
       }
@@ -5442,74 +4742,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово сужение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „zwężenie” po krótkim przykładzie."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня на _____ площадке проходит путь в финал.",
+            "fullRu": "Сегодня на тренировочной площадке проходит путь в финал.",
+            "translationPl": "Dzisiaj na lodowisku treningowym odbywa się droga do finału."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово растяжение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „rozciągnięcie” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Чёрная команда начинает игру _____.",
+            "fullRu": "Чёрная команда начинает игру спокойно.",
+            "translationPl": "Czarna drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово пауза после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „pauza” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Молодой игрок слушает тренера и смотрит на _____.",
+            "fullRu": "Молодой игрок слушает тренера и смотрит на партнёров.",
+            "translationPl": "Młody zawodnik słucha trenera i patrzy na partnerów."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово ускорение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „przyspieszenie” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово усталость после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „zmęczenie” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово концентрация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „koncentracja” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово решение после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „decyzja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово схема после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „schemat” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово комбинация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „kombinacja” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "В хоккейном тексте номер 15 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 15 мы повторяем слово момент после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 15 powtarzamy słowo „sytuacja” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 15.",
+            "fullRu": "После игры все обсуждают тему 15.",
+            "translationPl": "Po grze wszyscy omawiają temat 15."
           }
         ]
       }
@@ -5605,74 +4905,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово коридор после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „korytarz” po krótkim przykładzie."
+            "answer": "маленькой",
+            "translation": "małej",
+            "textWithGap": "Сегодня на _____ арене проходит трудная победа.",
+            "fullRu": "Сегодня на маленькой арене проходит трудная победа.",
+            "translationPl": "Dzisiaj na małej arenie odbywa się trudne zwycięstwo."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово угол после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „kąt” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Красная команда начинает игру _____.",
+            "fullRu": "Красная команда начинает игру спокойно.",
+            "translationPl": "Czerwona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово шанс после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „szansa” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Вратарь ловит шайбу и смотрит на _____.",
+            "fullRu": "Вратарь ловит шайбу и смотрит на партнёров.",
+            "translationPl": "Bramkarz łapie krążek i patrzy na partnerów."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово турнир после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „turniej” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово финал после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „finał” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово плей-офф после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „play-off” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово состав после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „skład” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово лидер после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „lider” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово новичок после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „debiutant” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "В хоккейном тексте номер 16 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 16 мы повторяем слово болельщик после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 16 powtarzamy słowo „kibic” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 16.",
+            "fullRu": "После игры все обсуждают тему 16.",
+            "translationPl": "Po grze wszyscy omawiają temat 16."
           }
         ]
       }
@@ -5768,74 +5068,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово партнёр после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „partner” po krótkim przykładzie."
+            "answer": "проходит",
+            "translation": "odbywa się",
+            "textWithGap": "Сегодня на школьном льду _____ план тренера.",
+            "fullRu": "Сегодня на школьном льду проходит план тренера.",
+            "translationPl": "Dzisiaj na szkolnym lodzie odbywa się plan trenera."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово соперник после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „przeciwnik” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Синяя команда начинает игру _____.",
+            "fullRu": "Синяя команда начинает игру спокойно.",
+            "translationPl": "Niebieska drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово хозяева после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „gospodarze” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Защитник делает передачу и смотрит на _____.",
+            "fullRu": "Защитник делает передачу и смотрит на партнёров.",
+            "translationPl": "Obrońca wykonuje podanie i patrzy na partnerów."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово гости после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „goście” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово раздевалка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „szatnia” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "овертайм",
-            "translation": "dogrywka",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово овертайм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „dogrywka” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "буллит",
-            "translation": "rzut karny",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово буллит после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „rzut karny” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово вбрасывание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „wznowienie” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово добивание после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „dobitka” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В хоккейном тексте номер 17 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 17 мы повторяем слово отскок после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 17 powtarzamy słowo „odbicie” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 17.",
+            "fullRu": "После игры все обсуждают тему 17.",
+            "translationPl": "Po grze wszyscy omawiają temat 17."
           }
         ]
       }
@@ -5931,74 +5231,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово пятак после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „pole bramkowe” po krótkim przykładzie."
+            "answer": "проходит",
+            "translation": "odbywa się",
+            "textWithGap": "Сегодня во дворе клуба _____ зимний кубок.",
+            "fullRu": "Сегодня во дворе клуба проходит зимний кубок.",
+            "translationPl": "Dzisiaj na klubowym podwórku odbywa się zimowy puchar."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово борт после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „banda” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Белая команда начинает игру _____.",
+            "fullRu": "Белая команда начинает игру спокойно.",
+            "translationPl": "Biała drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово звено после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „formacja” po krótkim przykładzie."
+            "answer": "Нападающий",
+            "translation": "napastnik",
+            "textWithGap": "_____ закрывает ворота и смотрит на партнёров.",
+            "fullRu": "Нападающий закрывает ворота и смотрит на партнёров.",
+            "translationPl": "Napastnik zamyka bramkę i patrzy na partnerów."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово раскатка после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „rozjazd” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово удаление после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „kara” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово перехват после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „przechwyt” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово контратака после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „kontratak” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово серия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „seria” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово форчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „forechecking” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В хоккейном тексте номер 18 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 18 мы повторяем слово бэкчекинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 18 powtarzamy słowo „backchecking” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 18.",
+            "fullRu": "После игры все обсуждают тему 18.",
+            "translationPl": "Po grze wszyscy omawiają temat 18."
           }
         ]
       }
@@ -6094,74 +5394,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово силовой после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „gra ciałem” po krótkim przykładzie."
+            "answer": "проходит",
+            "translation": "odbywa się",
+            "textWithGap": "Сегодня в новом дворце спорта _____ молодая лига.",
+            "fullRu": "Сегодня в новом дворце спорта проходит молодая лига.",
+            "translationPl": "Dzisiaj w nowym pałacu sportu odbywa się młoda liga."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово розыгрыш после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „rozegranie” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Зелёная команда начинает игру _____.",
+            "fullRu": "Зелёная команда начинает игру спокойно.",
+            "translationPl": "Zielona drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово диагональ после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „diagonala” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Капитан начинает атаку и смотрит на _____.",
+            "fullRu": "Капитан начинает атаку и смотрит на партнёров.",
+            "translationPl": "Kapitan zaczyna atak i patrzy na partnerów."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово фланг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „flanka” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово нейтральный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „neutralny” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово позиционный после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „pozycyjny” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово прессинг после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „pressing” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово темп после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „tempo” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово ритм после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „rytm” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "В хоккейном тексте номер 19 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 19 мы повторяем слово баланс после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 19 powtarzamy słowo „balans” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 19.",
+            "fullRu": "После игры все обсуждают тему 19.",
+            "translationPl": "Po grze wszyscy omawiają temat 19."
           }
         ]
       }
@@ -6257,74 +5557,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово компактность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „kompaktowość” po krótkim przykładzie."
+            "answer": "тренировочной",
+            "translation": "treningowej",
+            "textWithGap": "Сегодня на _____ площадке проходит последняя минута.",
+            "fullRu": "Сегодня на тренировочной площадке проходит последняя минута.",
+            "translationPl": "Dzisiaj na lodowisku treningowym odbywa się ostatnia minuta."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово интенсивность после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „intensywność” po krótkim przykładzie."
+            "answer": "спокойно",
+            "translation": "spokojnie",
+            "textWithGap": "Чёрная команда начинает игру _____.",
+            "fullRu": "Чёрная команда начинает игру спокойно.",
+            "translationPl": "Czarna drużyna zaczyna grę spokojnie."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово структура после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „struktura” po krótkim przykładzie."
+            "answer": "партнёров",
+            "translation": "partnerów",
+            "textWithGap": "Молодой игрок слушает тренера и смотрит на _____.",
+            "fullRu": "Молодой игрок слушает тренера и смотрит на партнёров.",
+            "translationPl": "Młody zawodnik słucha trenera i patrzy na partnerów."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово реализация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „skuteczność” po krótkim przykładzie."
+            "answer": "показывает",
+            "translation": "pokazuje",
+            "textWithGap": "Тренер _____ игрокам короткий план.",
+            "fullRu": "Тренер показывает игрокам короткий план.",
+            "translationPl": "Trener pokazuje zawodnikom krótki plan."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово дисциплина после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „dyscyplina” po krótkim przykładzie."
+            "answer": "катаются",
+            "translation": "jeżdżą",
+            "textWithGap": "В первом периоде команды много _____.",
+            "fullRu": "В первом периоде команды много катаются.",
+            "translationPl": "W pierwszej tercji drużyny dużo jeżdżą."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово инициатива после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „inicjatywa” po krótkim przykładzie."
+            "answer": "получает",
+            "translation": "otrzymuje",
+            "textWithGap": "Один игрок _____ шайбу у борта.",
+            "fullRu": "Один игрок получает шайбу у борта.",
+            "translationPl": "Jeden zawodnik dostaje krążek przy bandzie."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово адаптация после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „adaptacja” po krótkim przykładzie."
+            "answer": "площадки",
+            "translation": "boiska / lodowiska",
+            "textWithGap": "Он делает передачу в центр _____.",
+            "fullRu": "Он делает передачу в центр площадки.",
+            "translationPl": "Podaje do środka lodowiska."
           },
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово микромомент после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „mikromoment” po krótkim przykładzie."
+            "answer": "вратарь",
+            "translation": "bramkarz",
+            "textWithGap": "После броска _____ ловит шайбу.",
+            "fullRu": "После броска вратарь ловит шайбу.",
+            "translationPl": "Po strzale bramkarz łapie krążek."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово асимметрия после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „asymetria” po krótkim przykładzie."
+            "answer": "поддерживают",
+            "translation": "wspierają",
+            "textWithGap": "Болельщики громко _____ команду.",
+            "fullRu": "Болельщики громко поддерживают команду.",
+            "translationPl": "Kibice głośno wspierają drużynę."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В хоккейном тексте номер 20 мы повторяем слово _____ после короткого примера.",
-            "fullRu": "В хоккейном тексте номер 20 мы повторяем слово транзиция после короткого примера.",
-            "translationPl": "W tekście hokejowym numer 20 powtarzamy słowo „tranzycja” po krótkim przykładzie."
+            "answer": "обсуждают",
+            "translation": "omawiają",
+            "textWithGap": "После игры все _____ тему 20.",
+            "fullRu": "После игры все обсуждают тему 20.",
+            "translationPl": "Po grze wszyscy omawiają temat 20."
           }
         ]
       }
@@ -6432,74 +5732,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин форчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „forechecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Вратарь ловит шайбу, когда партнёры открываются между _____.",
+            "fullRu": "Вратарь ловит шайбу, когда партнёры открываются между защитниками.",
+            "translationPl": "Bramkarz łapie krążek, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин бэкчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „backchecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин розыгрыш помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „rozegranie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин диагональ помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „diagonala” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин фланг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „flanka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин нейтральный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „neutralny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин позиционный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „pozycyjny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин прессинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „pressing” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин темп помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „tempo” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 1 после тренировки, термин ритм помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 1 po treningu, termin „rytm” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -6605,74 +5905,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин баланс помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „balans” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про открытая тренировка _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про открытая тренировка начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie otwarty trening zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин компактность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „kompaktowość” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Защитник делает передачу, когда партнёры открываются между _____.",
+            "fullRu": "Защитник делает передачу, когда партнёры открываются между защитниками.",
+            "translationPl": "Obrońca wykonuje podanie, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин интенсивность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „intensywność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин структура помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „struktura” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин реализация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „skuteczność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин дисциплина помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „dyscyplina” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин инициатива помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „inicjatywa” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин адаптация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „adaptacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин страховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 2 после тренировки, термин подстраховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 2 po treningu, termin „podwójna asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -6778,74 +6078,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин владение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „posiadanie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Белая команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Белая команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Biała drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин продвижение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „progresja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Нападающий закрывает ворота, когда партнёры открываются между _____.",
+            "fullRu": "Нападающий закрывает ворота, когда партнёры открываются между защитниками.",
+            "translationPl": "Napastnik zamyka bramkę, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин давление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „presja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин контроль помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „kontrola” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин ротация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „rotacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин перевод помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „przeniesienie gry” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин сужение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „zwężenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин растяжение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „rozciągnięcie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин ускорение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „przyspieszenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 3 после тренировки, термин усталость помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 3 po treningu, termin „zmęczenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           }
         ]
       }
@@ -6951,74 +6251,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин вбрасывание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „wznowienie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "болельщиков",
+            "translation": "kibiców",
+            "textWithGap": "Встреча про вечер _____ начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про вечер болельщиков начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie wieczór kibiców zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин добивание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „dobitka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Зелёная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Зелёная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Zielona drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин отскок помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „odbicie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Капитан начинает атаку, когда партнёры открываются между _____.",
+            "fullRu": "Капитан начинает атаку, когда партнёры открываются между защитниками.",
+            "translationPl": "Kapitan zaczyna atak, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин пятак помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „pole bramkowe” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин борт помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „banda” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин звено помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „formacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин раскатка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „rozjazd” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин удаление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „kara” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин силовой помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „gra ciałem” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 4 после тренировки, термин перехват помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 4 po treningu, termin „przechwyt” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -7124,74 +6424,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин контратака помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „kontratak” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Чёрная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Чёрная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Czarna drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин микромомент помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „mikromoment” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Молодой игрок слушает тренера, когда партнёры открываются между _____.",
+            "fullRu": "Молодой игрок слушает тренера, когда партнёры открываются между защитниками.",
+            "translationPl": "Młody zawodnik słucha trenera, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин асимметрия помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „asymetria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин транзиция помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „tranzycja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин перегруз помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „przeciążenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин полупространство помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „półprzestrzeń” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин вариативность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „wariantowość” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин синхронизация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „synchronizacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин рациональность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „racjonalność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 5 после тренировки, термин устойчивость помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 5 po treningu, termin „stabilność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -7297,74 +6597,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин модель помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „model” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про ледовый урок _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про ледовый урок начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie lekcja na lodzie zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин анализ помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „analiza” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Вратарь ловит шайбу, когда партнёры открываются между _____.",
+            "fullRu": "Вратарь ловит шайбу, когда партнёры открываются между защитниками.",
+            "translationPl": "Bramkarz łapie krążek, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин эпизод помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „epizod” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин манёвр помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „manewr” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин траектория помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „trajektoria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин ориентир помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „punkt odniesienia” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин пауза помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „pauza” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин концентрация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „koncentracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин решение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „decyzja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 6 после тренировки, термин схема помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 6 po treningu, termin „schemat” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-6 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-6 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-6 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -7470,74 +6770,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин комбинация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „kombinacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Синяя команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Синяя команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Niebieska drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин момент помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „sytuacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Защитник делает передачу, когда партнёры открываются между _____.",
+            "fullRu": "Защитник делает передачу, когда партнёры открываются между защитниками.",
+            "translationPl": "Obrońca wykonuje podanie, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин коридор помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „korytarz” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин угол помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „kąt” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин шанс помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „szansa” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин серия помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „seria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин турнир помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „turniej” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин финал помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „finał” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин плей-офф помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „play-off” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 7 после тренировки, термин состав помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 7 po treningu, termin „skład” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -7643,74 +6943,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин лидер помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „lider” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про домашняя серия _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про домашняя серия начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie seria domowa zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин новичок помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „debiutant” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Нападающий закрывает ворота, когда партнёры открываются между _____.",
+            "fullRu": "Нападающий закрывает ворота, когда партнёры открываются между защитниками.",
+            "translationPl": "Napastnik zamyka bramkę, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин партнёр помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „partner” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин соперник помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „przeciwnik” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин хозяева помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „gospodarze” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин гости помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „goście” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин болельщик помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „kibic” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин трибуна помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „trybuna” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин раздевалка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „szatnia” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 8 после тренировки, термин разминка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 8 po treningu, termin „rozgrzewka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -7816,74 +7116,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин форчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „forechecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про школьная команда _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про школьная команда начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie drużyna szkolna zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин бэкчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „backchecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Капитан начинает атаку, когда партнёры открываются между _____.",
+            "fullRu": "Капитан начинает атаку, когда партнёры открываются между защитниками.",
+            "translationPl": "Kapitan zaczyna atak, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин розыгрыш помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „rozegranie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин диагональ помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „diagonala” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин фланг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „flanka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин нейтральный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „neutralny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин позиционный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „pozycyjny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин прессинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „pressing” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин темп помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „tempo” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 9 после тренировки, термин ритм помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 9 po treningu, termin „rytm” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-9 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-9 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-9 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -7989,74 +7289,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин баланс помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „balans” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про городская арена _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про городская арена начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie miejska arena zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин компактность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „kompaktowość” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Молодой игрок слушает тренера, когда партнёры открываются между _____.",
+            "fullRu": "Молодой игрок слушает тренера, когда партнёры открываются между защитниками.",
+            "translationPl": "Młody zawodnik słucha trenera, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин интенсивность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „intensywność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин структура помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „struktura” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин реализация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „skuteczność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин дисциплина помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „dyscyplina” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин инициатива помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „inicjatywa” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин адаптация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „adaptacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин страховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 10 после тренировки, термин подстраховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 10 po treningu, termin „podwójna asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-10 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-10 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-10 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -8162,74 +7462,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин владение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „posiadanie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Красная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Красная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Czerwona drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин продвижение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „progresja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Вратарь ловит шайбу, когда партнёры открываются между _____.",
+            "fullRu": "Вратарь ловит шайбу, когда партнёры открываются между защитниками.",
+            "translationPl": "Bramkarz łapie krążek, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин давление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „presja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин контроль помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „kontrola” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин ротация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „rotacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин перевод помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „przeniesienie gry” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин сужение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „zwężenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин растяжение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „rozciągnięcie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин ускорение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „przyspieszenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 11 после тренировки, термин усталость помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 11 po treningu, termin „zmęczenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-11 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-11 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-11 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -8335,74 +7635,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин вбрасывание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „wznowienie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про новая пятёрка _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про новая пятёрка начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie nowa piątka zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин добивание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „dobitka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Синяя команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Синяя команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Niebieska drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин отскок помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „odbicie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Защитник делает передачу, когда партнёры открываются между _____.",
+            "fullRu": "Защитник делает передачу, когда партнёры открываются между защитниками.",
+            "translationPl": "Obrońca wykonuje podanie, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин пятак помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „pole bramkowe” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин борт помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „banda” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин звено помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „formacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин раскатка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „rozjazd” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин удаление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „kara” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин силовой помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „gra ciałem” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 12 после тренировки, термин перехват помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 12 po treningu, termin „przechwyt” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           }
         ]
       }
@@ -8508,74 +7808,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "контратака",
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про игра на скорость _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про игра на скорость начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie gra na szybkość zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
+          },
+          {
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Белая команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Белая команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Biała drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
+          },
+          {
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Нападающий закрывает ворота, когда партнёры открываются между _____.",
+            "fullRu": "Нападающий закрывает ворота, когда партнёры открываются между защитниками.",
+            "translationPl": "Napastnik zamyka bramkę, kiedy partnerzy otwierają się między obrońcami."
+          },
+          {
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
+          },
+          {
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
+          },
+          {
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
+          },
+          {
+            "answer": "контратакой",
             "translation": "kontratak",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин контратака помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „kontratak” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин микромомент помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „mikromoment” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин асимметрия помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „asymetria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин транзиция помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „tranzycja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин перегруз помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „przeciążenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин полупространство помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „półprzestrzeń” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин вариативность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „wariantowość” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин синхронизация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „synchronizacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин рациональность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „racjonalność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
-          },
-          {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 13 после тренировки, термин устойчивость помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 13 po treningu, termin „stabilność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -8681,74 +7981,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин модель помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „model” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про день капитана _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про день капитана начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie dzień kapitana zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин анализ помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „analiza” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Зелёная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Зелёная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Zielona drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин эпизод помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „epizod” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Капитан начинает атаку, когда партнёры открываются между _____.",
+            "fullRu": "Капитан начинает атаку, когда партнёры открываются между защитниками.",
+            "translationPl": "Kapitan zaczyna atak, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин манёвр помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „manewr” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин траектория помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „trajektoria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин ориентир помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „punkt odniesienia” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин пауза помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „pauza” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин концентрация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „koncentracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин решение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „decyzja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 14 после тренировки, термин схема помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 14 po treningu, termin „schemat” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           }
         ]
       }
@@ -8854,74 +8154,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин комбинация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „kombinacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про путь в финал _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про путь в финал начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie droga do finału zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин момент помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „sytuacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Чёрная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Чёрная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Czarna drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин коридор помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „korytarz” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Молодой игрок слушает тренера, когда партнёры открываются между _____.",
+            "fullRu": "Молодой игрок слушает тренера, когда партнёры открываются между защитниками.",
+            "translationPl": "Młody zawodnik słucha trenera, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин угол помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „kąt” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин шанс помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „szansa” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин серия помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „seria” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин турнир помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „turniej” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин финал помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „finał” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин плей-офф помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „play-off” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 15 после тренировки, термин состав помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 15 po treningu, termin „skład” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-15 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-15 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-15 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -9027,74 +8327,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин лидер помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „lider” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про трудная победа _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про трудная победа начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie trudne zwycięstwo zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин новичок помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „debiutant” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Красная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Красная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Czerwona drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин партнёр помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „partner” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин соперник помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „przeciwnik” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин хозяева помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „gospodarze” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин гости помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „goście” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин болельщик помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „kibic” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин трибуна помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „trybuna” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин раздевалка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „szatnia” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 16 после тренировки, термин разминка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 16 po treningu, termin „rozgrzewka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -9200,74 +8500,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин форчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „forechecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про план тренера _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про план тренера начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie plan trenera zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин бэкчекинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „backchecking” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Синяя команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Синяя команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Niebieska drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин розыгрыш помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „rozegranie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Защитник делает передачу, когда партнёры открываются между _____.",
+            "fullRu": "Защитник делает передачу, когда партнёры открываются между защитниками.",
+            "translationPl": "Obrońca wykonuje podanie, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин диагональ помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „diagonala” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин фланг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „flanka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин нейтральный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „neutralny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин позиционный помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „pozycyjny” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин прессинг помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „pressing” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин темп помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „tempo” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 17 после тренировки, термин ритм помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 17 po treningu, termin „rytm” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-17 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-17 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-17 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -9373,74 +8673,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин баланс помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „balans” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про зимний кубок _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про зимний кубок начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie zimowy puchar zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин компактность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „kompaktowość” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Нападающий закрывает ворота, когда партнёры открываются между _____.",
+            "fullRu": "Нападающий закрывает ворота, когда партнёры открываются между защитниками.",
+            "translationPl": "Napastnik zamyka bramkę, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин интенсивность помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „intensywność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин структура помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „struktura” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "меньшинстве",
+            "translation": "osłabienie",
+            "textWithGap": "В _____ игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "fullRu": "В меньшинстве игроки закрывают центр и помогают вратарю видеть шайбу.",
+            "translationPl": "W osłabieniu zawodnicy zamykają środek i pomagają bramkarzowi widzieć krążek."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин реализация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „skuteczność” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин дисциплина помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „dyscyplina” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин инициатива помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „inicjatywa” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин адаптация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „adaptacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин страховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 18 после тренировки, термин подстраховка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 18 po treningu, termin „podwójna asekuracja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-18 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-18 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-18 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -9546,74 +8846,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин владение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „posiadanie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "начинается",
+            "translation": "zaczyna się",
+            "textWithGap": "Встреча про молодая лига _____ без спешки, потому что соперники осторожно проверяют оборону.",
+            "fullRu": "Встреча про молодая лига начинается без спешки, потому что соперники осторожно проверяют оборону.",
+            "translationPl": "Spotkanie o temacie młoda liga zaczyna się bez pośpiechu, ponieważ rywale ostrożnie sprawdzają obronę."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин продвижение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „progresja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Капитан начинает атаку, когда партнёры открываются между _____.",
+            "fullRu": "Капитан начинает атаку, когда партнёры открываются между защитниками.",
+            "translationPl": "Kapitan zaczyna atak, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин давление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „presja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "объясняет",
+            "translation": "wyjaśnia",
+            "textWithGap": "Тренер _____, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "fullRu": "Тренер объясняет, что лишний риск у своей синей линии может привести к опасному моменту.",
+            "translationPl": "Trener wyjaśnia, że zbędne ryzyko przy własnej niebieskiej linii może doprowadzić do groźnej sytuacji."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин контроль помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „kontrola” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "становятся",
+            "translation": "stają się",
+            "textWithGap": "Во втором периоде темп становится выше, поэтому смены _____ короче.",
+            "fullRu": "Во втором периоде темп становится выше, поэтому смены становятся короче.",
+            "translationPl": "W drugiej tercji tempo staje się wyższe, dlatego zmiany robią się krótsze."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин ротация помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „rotacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин перевод помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „przeniesienie gry” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин сужение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „zwężenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "контратакой",
+            "translation": "kontratak",
+            "textWithGap": "Хозяева отвечают быстрой _____ через левый фланг.",
+            "fullRu": "Хозяева отвечают быстрой контратакой через левый фланг.",
+            "translationPl": "Gospodarze odpowiadają szybką kontrą przez lewą flankę."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин растяжение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „rozciągnięcie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин ускорение помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „przyspieszenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 19 после тренировки, термин усталость помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 19 po treningu, termin „zmęczenie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           }
         ]
       }
@@ -9719,74 +9019,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин вбрасывание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „wznowienie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "старается",
+            "translation": "stara się",
+            "textWithGap": "Чёрная команда _____ чаще выходить из зоны через короткий пас.",
+            "fullRu": "Чёрная команда старается чаще выходить из зоны через короткий пас.",
+            "translationPl": "Czarna drużyna stara się częściej wychodzić ze strefy krótkim podaniem."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин добивание помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „dobitka” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "защитниками",
+            "translation": "obrońcami",
+            "textWithGap": "Молодой игрок слушает тренера, когда партнёры открываются между _____.",
+            "fullRu": "Молодой игрок слушает тренера, когда партнёры открываются между защитниками.",
+            "translationPl": "Młody zawodnik słucha trenera, kiedy partnerzy otwierają się między obrońcami."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин отскок помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „odbicie” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "большинстве",
+            "translation": "przewaga",
+            "textWithGap": "Когда команда играет в _____, она двигает шайбу быстрее и ищет свободный бросок.",
+            "fullRu": "Когда команда играет в большинстве, она двигает шайбу быстрее и ищет свободный бросок.",
+            "translationPl": "Kiedy drużyna gra w przewadze, szybciej przesuwa krążek i szuka wolnego strzału."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин пятак помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „pole bramkowe” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "подсказывает",
+            "translation": "podpowiada",
+            "textWithGap": "После потери шайбы капитан сразу возвращается назад и _____ защитнику.",
+            "fullRu": "После потери шайбы капитан сразу возвращается назад и подсказывает защитнику.",
+            "translationPl": "Po stracie krążka kapitan od razu wraca i podpowiada obrońcy."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин борт помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „banda” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "останавливает",
+            "translation": "zatrzymuje",
+            "textWithGap": "Судья _____ игру после борьбы у борта, но удаления нет.",
+            "fullRu": "Судья останавливает игру после борьбы у борта, но удаления нет.",
+            "translationPl": "Sędzia zatrzymuje grę po walce przy bandzie, ale nie ma kary."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин звено помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „formacja” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "добивания",
+            "translation": "dobitki",
+            "textWithGap": "Гости начинают чаще бросать от синей линии и ждать _____.",
+            "fullRu": "Гости начинают чаще бросать от синей линии и ждать добивания.",
+            "translationPl": "Goście zaczynają częściej strzelać z niebieskiej linii i czekać na dobitkę."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин раскатка помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „rozjazd” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "периодом",
+            "translation": "tercją",
+            "textWithGap": "Перед третьим _____ тренер меняет одно звено, потому что игроки устали.",
+            "fullRu": "Перед третьим периодом тренер меняет одно звено, потому что игроки устали.",
+            "translationPl": "Przed trzecią tercją trener zmienia jedną formację, ponieważ zawodnicy są zmęczeni."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин удаление помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „kara” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "сохраняет",
+            "translation": "zachowuje",
+            "textWithGap": "Последние минуты проходят под давлением, но команда _____ порядок.",
+            "fullRu": "Последние минуты проходят под давлением, но команда сохраняет порядок.",
+            "translationPl": "Ostatnie minuty mijają pod presją, ale drużyna zachowuje porządek."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин силовой помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „gra ciałem” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "Заблокированный",
+            "translation": "zablokowany",
+            "textWithGap": "_____ бросок оказывается таким же важным, как гол.",
+            "fullRu": "Заблокированный бросок оказывается таким же важным, как гол.",
+            "translationPl": "Zablokowany strzał okazuje się równie ważny jak gol."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин _____ помогает точнее описать выбор позиции и действие игроков.",
-            "fullRu": "Когда команда подробно разбирает игровой эпизод 20 после тренировки, термин перехват помогает точнее описать выбор позиции и действие игроков.",
-            "translationPl": "Kiedy drużyna szczegółowo omawia akcję 20 po treningu, termin „przechwyt” pomaga dokładniej opisać wybór pozycji i działanie zawodników."
+            "answer": "спокойные",
+            "translation": "spokojne",
+            "textWithGap": "В наборе B1-20 главная тема — командная работа и _____ решения.",
+            "fullRu": "В наборе B1-20 главная тема — командная работа и спокойные решения.",
+            "translationPl": "W zestawie B1-20 główny temat to praca zespołowa i spokojne decyzje."
           }
         ]
       }
@@ -9904,74 +9204,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие микромомент связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „mikromoment” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие асимметрия связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „asymetria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие транзиция связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „tranzycja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие перегруз связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „przeciążenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие полупространство связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „półprzestrzeń” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие вариативность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „wariantowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие синхронизация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „synchronizacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие рациональность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „racjonalność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие устойчивость связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „stabilność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 1 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 1 понятие модель связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 1 pojęcie „model” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-1 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-1 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-1 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -10087,74 +9387,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие анализ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „analiza” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «открытая тренировка» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «открытая тренировка» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „otwarty trening” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие эпизод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „epizod” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие манёвр связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „manewr” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие траектория связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „trajektoria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие ориентир связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „punkt odniesienia” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие компактность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „kompaktowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие интенсивность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „intensywność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие структура связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „struktura” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие реализация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „skuteczność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 2 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 2 понятие дисциплина связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 2 pojęcie „dyscyplina” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-2 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-2 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-2 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -10270,74 +9570,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие адаптация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „adaptacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «игра юниоров» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «игра юниоров» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „gra juniorów” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие владение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „posiadanie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие продвижение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „progresja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие давление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „presja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "контроль",
-            "translation": "kontrola",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие контроль связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „kontrola” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие ротация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „rotacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие перевод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „przeniesienie gry” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие растяжение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „rozciągnięcie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие форчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „forechecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 3 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 3 понятие бэкчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 3 pojęcie „backchecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "В наборе B2-3 хоккей описан как сложная модель выбора, темпа и _____.",
+            "fullRu": "В наборе B2-3 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-3 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -10453,74 +9753,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие вбрасывание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „wznowienie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие добивание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „dobitka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие отскок связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „odbicie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие пятак связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „pole bramkowe” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие борт связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „banda” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие звено связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „formacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие раскатка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „rozjazd” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие удаление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „kara” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие силовой связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „gra ciałem” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 4 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 4 понятие перехват связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 4 pojęcie „przechwyt” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           }
         ]
       }
@@ -10636,74 +9936,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие контратака связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „kontratak” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие розыгрыш связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „rozegranie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие диагональ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „diagonala” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие фланг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „flanka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие нейтральный связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „neutralny” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие позиционный связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „pozycyjny” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие прессинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „pressing” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие темп связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „tempo” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие ритм связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „rytm” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 5 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 5 понятие баланс связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 5 pojęcie „balans” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           }
         ]
       }
@@ -10819,74 +10119,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие инициатива связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „inicjatywa” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «ледовый урок» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «ледовый урок» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „lekcja na lodzie” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие страховка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „asekuracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие подстраховка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „podwójna asekuracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие сужение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „zwężenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие пауза связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „pauza” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие ускорение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „przyspieszenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие усталость связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „zmęczenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие концентрация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „koncentracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие решение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „decyzja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 6 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 6 понятие схема связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 6 pojęcie „schemat” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "В наборе B2-6 хоккей описан как сложная модель выбора, темпа и _____.",
+            "fullRu": "В наборе B2-6 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-6 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -11002,74 +10302,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие комбинация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „kombinacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «командная поездка» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «командная поездка» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „wyjazd drużyny” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие момент связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „sytuacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие коридор связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „korytarz” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие угол связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „kąt” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие шанс связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „szansa” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие серия связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „seria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие турнир связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „turniej” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие финал связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „finał” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие плей-офф связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „play-off” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 7 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 7 понятие состав связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 7 pojęcie „skład” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           }
         ]
       }
@@ -11185,74 +10485,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие лидер связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „lider” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие новичок связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „debiutant” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие партнёр связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „partner” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие соперник связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „przeciwnik” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие хозяева связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „gospodarze” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие гости связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „goście” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие болельщик связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „kibic” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие трибуна связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „trybuna” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие раздевалка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „szatnia” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 8 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 8 понятие разминка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 8 pojęcie „rozgrzewka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "В наборе B2-8 хоккей описан как сложная модель выбора, темпа и _____.",
+            "fullRu": "В наборе B2-8 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-8 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -11368,74 +10668,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие микромомент связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „mikromoment” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие асимметрия связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „asymetria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие транзиция связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „tranzycja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие перегруз связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „przeciążenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие полупространство связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „półprzestrzeń” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие вариативность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „wariantowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие синхронизация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „synchronizacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие рациональность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „racjonalność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие устойчивость связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „stabilność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 9 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 9 понятие модель связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 9 pojęcie „model” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-9 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-9 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-9 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -11551,74 +10851,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие анализ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „analiza” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие эпизод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „epizod” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие манёвр связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „manewr” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие траектория связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „trajektoria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие ориентир связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „punkt odniesienia” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
             "answer": "компактность",
             "translation": "kompaktowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие компактность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „kompaktowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие интенсивность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „intensywność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие структура связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „struktura” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие реализация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „skuteczność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 10 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 10 понятие дисциплина связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 10 pojęcie „dyscyplina” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
+          },
+          {
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
+          },
+          {
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           }
         ]
       }
@@ -11734,74 +11034,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие адаптация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „adaptacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «вратарский день» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «вратарский день» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „dzień bramkarza” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие владение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „posiadanie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие продвижение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „progresja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие давление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „presja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "контроль",
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
+          },
+          {
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
+          },
+          {
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
+          },
+          {
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
+          },
+          {
+            "answer": "контролем",
             "translation": "kontrola",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие контроль связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „kontrola” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие ротация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „rotacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие перевод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „przeniesienie gry” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие растяжение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „rozciągnięcie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие форчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „forechecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 11 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 11 понятие бэкчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 11 pojęcie „backchecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "В наборе B2-11 хоккей описан как сложная модель выбора, темпа и _____.",
+            "fullRu": "В наборе B2-11 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-11 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -11917,74 +11217,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие вбрасывание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „wznowienie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «новая пятёрка» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «новая пятёрка» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „nowa piątka” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие добивание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „dobitka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие отскок связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „odbicie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие пятак связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „pole bramkowe” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие борт связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „banda” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие звено связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „formacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие раскатка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „rozjazd” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие удаление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „kara” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие силовой связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „gra ciałem” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 12 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 12 понятие перехват связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 12 pojęcie „przechwyt” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           }
         ]
       }
@@ -12100,74 +11400,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "контратака",
-            "translation": "kontratak",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие контратака связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „kontratak” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "розыгрыш",
-            "translation": "rozegranie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие розыгрыш связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „rozegranie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "диагональ",
-            "translation": "diagonala",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие диагональ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „diagonala” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "фланг",
-            "translation": "flanka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие фланг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „flanka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "нейтральный",
-            "translation": "neutralny",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие нейтральный связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „neutralny” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "позиционный",
-            "translation": "pozycyjny",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие позиционный связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „pozycyjny” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "прессинг",
-            "translation": "pressing",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие прессинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „pressing” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "темп",
-            "translation": "tempo",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие темп связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „tempo” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "ритм",
-            "translation": "rytm",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие ритм связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „rytm” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "баланс",
-            "translation": "balans",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 13 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 13 понятие баланс связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 13 pojęcie „balans” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           }
         ]
       }
@@ -12283,74 +11583,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "инициатива",
-            "translation": "inicjatywa",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие инициатива связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „inicjatywa” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "страховка",
-            "translation": "asekuracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие страховка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „asekuracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "подстраховка",
-            "translation": "podwójna asekuracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие подстраховка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „podwójna asekuracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "сужение",
-            "translation": "zwężenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие сужение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „zwężenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "пауза",
-            "translation": "pauza",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие пауза связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „pauza” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "ускорение",
-            "translation": "przyspieszenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие ускорение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „przyspieszenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "усталость",
-            "translation": "zmęczenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие усталость связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „zmęczenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "концентрация",
-            "translation": "koncentracja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие концентрация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „koncentracja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "решение",
-            "translation": "decyzja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие решение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „decyzja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "схема",
-            "translation": "schemat",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 14 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 14 понятие схема связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 14 pojęcie „schemat” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-14 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-14 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-14 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -12466,74 +11766,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "комбинация",
-            "translation": "kombinacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие комбинация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „kombinacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "момент",
-            "translation": "sytuacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие момент связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „sytuacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "коридор",
-            "translation": "korytarz",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие коридор связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „korytarz” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "угол",
-            "translation": "kąt",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие угол связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „kąt” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "шанс",
-            "translation": "szansa",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие шанс связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „szansa” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "серия",
-            "translation": "seria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие серия связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „seria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "турнир",
-            "translation": "turniej",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие турнир связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „turniej” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "финал",
-            "translation": "finał",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие финал связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „finał” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "плей-офф",
-            "translation": "play-off",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие плей-офф связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „play-off” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "состав",
-            "translation": "skład",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 15 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 15 понятие состав связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 15 pojęcie „skład” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-15 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-15 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-15 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -12649,74 +11949,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "лидер",
-            "translation": "lider",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие лидер связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „lider” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "новичок",
-            "translation": "debiutant",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие новичок связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „debiutant” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "партнёр",
-            "translation": "partner",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие партнёр связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „partner” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "несколькими",
+            "translation": "kilkoma",
+            "textWithGap": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны _____ передачами.",
+            "fullRu": "В большинстве тренер просит не бросать сразу, а растянуть квадрат обороны несколькими передачами.",
+            "translationPl": "W przewadze trener prosi, aby nie strzelać od razu, lecz rozciągnąć kwadrat obrony kilkoma podaniami."
           },
           {
-            "answer": "соперник",
-            "translation": "przeciwnik",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие соперник связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „przeciwnik” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "хозяева",
-            "translation": "gospodarze",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие хозяева связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „gospodarze” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "гости",
-            "translation": "goście",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие гости связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „goście” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "болельщик",
-            "translation": "kibic",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие болельщик связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „kibic” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "разворачиваться",
+            "translation": "rozwijać się / rozgrywać się",
+            "textWithGap": "Защитники гостей вынуждены _____, и именно тогда появляется окно для броска.",
+            "fullRu": "Защитники гостей вынуждены разворачиваться, и именно тогда появляется окно для броска.",
+            "translationPl": "Obrońcy gości muszą się obracać i właśnie wtedy pojawia się okno do strzału."
           },
           {
-            "answer": "трибуна",
-            "translation": "trybuna",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие трибуна связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „trybuna” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "раздевалка",
-            "translation": "szatnia",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие раздевалка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „szatnia” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           },
           {
-            "answer": "разминка",
-            "translation": "rozgrzewka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 16 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 16 понятие разминка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 16 pojęcie „rozgrzewka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-16 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-16 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-16 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -12832,74 +12132,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "микромомент",
-            "translation": "mikromoment",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие микромомент связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „mikromoment” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «план тренера» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «план тренера» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „plan trenera” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "асимметрия",
-            "translation": "asymetria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие асимметрия связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „asymetria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "транзиция",
-            "translation": "tranzycja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие транзиция связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „tranzycja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "превращается",
+            "translation": "zamienia się",
+            "textWithGap": "Такой приём требует синхронного движения, иначе владение быстро _____ в потерю.",
+            "fullRu": "Такой приём требует синхронного движения, иначе владение быстро превращается в потерю.",
+            "translationPl": "Taki zabieg wymaga zsynchronizowanego ruchu, inaczej posiadanie szybko zamienia się w stratę."
           },
           {
-            "answer": "перегруз",
-            "translation": "przeciążenie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие перегруз связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „przeciążenie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "компактность",
+            "translation": "kompaktowość",
+            "textWithGap": "После длинной смены даже технически сильное звено теряет _____ в средней зоне.",
+            "fullRu": "После длинной смены даже технически сильное звено теряет компактность в средней зоне.",
+            "translationPl": "Po długiej zmianie nawet technicznie mocna formacja traci kompaktowość w strefie środkowej."
           },
           {
-            "answer": "полупространство",
-            "translation": "półprzestrzeń",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие полупространство связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „półprzestrzeń” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "вариативность",
-            "translation": "wariantowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие вариативность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „wariantowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "синхронизация",
-            "translation": "synchronizacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие синхронизация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „synchronizacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "рациональность",
-            "translation": "racjonalność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие рациональность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „racjonalność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "устойчивость",
-            "translation": "stabilność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие устойчивость связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „stabilność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "модель",
-            "translation": "model",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 17 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 17 понятие модель связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 17 pojęcie „model” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           }
         ]
       }
@@ -13015,74 +12315,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "анализ",
-            "translation": "analiza",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие анализ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „analiza” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "эпизод",
-            "translation": "epizod",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие эпизод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „epizod” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "манёвр",
-            "translation": "manewr",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие манёвр связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „manewr” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "траектория",
-            "translation": "trajektoria",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие траектория связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „trajektoria” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "ориентир",
-            "translation": "punkt odniesienia",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие ориентир связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „punkt odniesienia” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "подготовки",
+            "translation": "przygotowania",
+            "textWithGap": "Решение бросать без _____ выглядит простым, но оно возникает из длинной цепочки действий.",
+            "fullRu": "Решение бросать без подготовки выглядит простым, но оно возникает из длинной цепочки действий.",
+            "translationPl": "Decyzja o strzale bez przygotowania wygląda prosto, ale wynika z długiego łańcucha działań."
           },
           {
-            "answer": "компактность",
-            "translation": "kompaktowość",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие компактность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „kompaktowość” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "интенсивность",
-            "translation": "intensywność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие интенсивность связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „intensywność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
           },
           {
-            "answer": "структура",
-            "translation": "struktura",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие структура связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „struktura” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "Обороняющаяся",
+            "translation": "broniąca się",
+            "textWithGap": "_____ команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "fullRu": "Обороняющаяся команда принимает этот риск и оставляет только дальний бросок с неудобного угла.",
+            "translationPl": "Drużyna broniąca akceptuje to ryzyko i zostawia tylko daleki strzał z niewygodnego kąta."
           },
           {
-            "answer": "реализация",
-            "translation": "skuteczność",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие реализация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „skuteczność” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролем",
+            "translation": "kontrola",
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           },
           {
-            "answer": "дисциплина",
-            "translation": "dyscyplina",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 18 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 18 понятие дисциплина связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 18 pojęcie „dyscyplina” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "сложная",
+            "translation": "złożona",
+            "textWithGap": "В наборе B2-18 хоккей описан как _____ модель выбора, темпа и пространства.",
+            "fullRu": "В наборе B2-18 хоккей описан как сложная модель выбора, темпа и пространства.",
+            "translationPl": "W zestawie B2-18 hokej opisano jako złożony model wyboru, tempa i przestrzeni."
           }
         ]
       }
@@ -13198,74 +12498,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "адаптация",
-            "translation": "adaptacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие адаптация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „adaptacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «молодая лига» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «молодая лига» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „młoda liga” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "владение",
-            "translation": "posiadanie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие владение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „posiadanie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "продвижение",
-            "translation": "progresja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие продвижение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „progresja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "пространства",
+            "translation": "przestrzeń",
+            "textWithGap": "Если центральный нападающий опускается ниже, крайние получают больше _____ для ускорения.",
+            "fullRu": "Если центральный нападающий опускается ниже, крайние получают больше пространства для ускорения.",
+            "translationPl": "Jeśli środkowy napastnik schodzi niżej, skrzydłowi dostają więcej przestrzeni do przyspieszenia."
           },
           {
-            "answer": "давление",
-            "translation": "presja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие давление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „presja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "контроль",
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
+          },
+          {
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
+          },
+          {
+            "answer": "преимущество",
+            "translation": "przewaga",
+            "textWithGap": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное _____.",
+            "fullRu": "Соперник снимает вратаря и перегружает один фланг, чтобы создать численное преимущество.",
+            "translationPl": "Przeciwnik zdejmuje bramkarza i przeciąża jedną flankę, aby stworzyć przewagę liczebną."
+          },
+          {
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
+          },
+          {
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
+          },
+          {
+            "answer": "контролем",
             "translation": "kontrola",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие контроль связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „kontrola” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "ротация",
-            "translation": "rotacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие ротация связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „rotacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "перевод",
-            "translation": "przeniesienie gry",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие перевод связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „przeniesienie gry” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "растяжение",
-            "translation": "rozciągnięcie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие растяжение связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „rozciągnięcie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "форчекинг",
-            "translation": "forechecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие форчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „forechecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
-          },
-          {
-            "answer": "бэкчекинг",
-            "translation": "backchecking",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 19 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 19 понятие бэкчекинг связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 19 pojęcie „backchecking” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "textWithGap": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим _____.",
+            "fullRu": "Такой матч полезен для анализа, потому что в нём видна связь между деталями и общим контролем.",
+            "translationPl": "Taki mecz jest przydatny do analizy, ponieważ widać w nim związek między detalami a ogólną kontrolą."
           }
         ]
       }
@@ -13381,74 +12681,74 @@ export const TASK_SETS = {
       "repeatExercise": {
         "sentences": [
           {
-            "answer": "вбрасывание",
-            "translation": "wznowienie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие вбрасывание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „wznowienie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "взаимосвязанных",
+            "translation": "powiązanych ze sobą",
+            "textWithGap": "Текст о теме «последняя минута» рассматривает матч как систему _____ решений, а не как набор отдельных эпизодов.",
+            "fullRu": "Текст о теме «последняя минута» рассматривает матч как систему взаимосвязанных решений, а не как набор отдельных эпизодов.",
+            "translationPl": "Tekst o temacie „ostatnia minuta” traktuje mecz jako system powiązanych decyzji, a nie zbiór osobnych akcji."
           },
           {
-            "answer": "добивание",
-            "translation": "dobitka",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие добивание связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „dobitka” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "соперника",
+            "translation": "przeciwnika",
+            "textWithGap": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление _____.",
+            "fullRu": "Команда строит выход из зоны так, чтобы первый пас не попадал под прямое давление соперника.",
+            "translationPl": "Drużyna buduje wyjście ze strefy tak, aby pierwszy pas nie trafiał pod bezpośrednią presję przeciwnika."
           },
           {
-            "answer": "отскок",
-            "translation": "odbicie",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие отскок связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „odbicie” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "защитников",
+            "translation": "obrońców",
+            "textWithGap": "Пауза с шайбой иногда важнее скорости, потому что она заставляет _____ менять ориентиры.",
+            "fullRu": "Пауза с шайбой иногда важнее скорости, потому что она заставляет защитников менять ориентиры.",
+            "translationPl": "Pauza z krążkiem bywa ważniejsza od szybkości, ponieważ zmusza obrońców do zmiany punktów odniesienia."
           },
           {
-            "answer": "пятак",
-            "translation": "pole bramkowe",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие пятак связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „pole bramkowe” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "контролирует",
+            "translation": "kontroluje",
+            "textWithGap": "Голкипер _____ не только первый бросок, но и направление возможного отскока.",
+            "fullRu": "Голкипер контролирует не только первый бросок, но и направление возможного отскока.",
+            "translationPl": "Bramkarz kontroluje nie tylko pierwszy strzał, lecz także kierunek możliwego odbicia."
           },
           {
-            "answer": "борт",
-            "translation": "banda",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие борт связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „banda” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "следствием",
+            "translation": "skutkiem",
+            "textWithGap": "Аналитики называют этот момент _____ усталости, а не ошибкой одного игрока.",
+            "fullRu": "Аналитики называют этот момент следствием усталости, а не ошибкой одного игрока.",
+            "translationPl": "Analitycy nazywają ten moment skutkiem zmęczenia, a nie błędem jednego zawodnika."
           },
           {
-            "answer": "звено",
-            "translation": "formacja",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие звено связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „formacja” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "растянуть",
+            "translation": "rozciągnąć",
+            "textWithGap": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы _____ оборону.",
+            "fullRu": "Во втором периоде хозяева чаще переводят шайбу на слабую сторону, чтобы растянуть оборону.",
+            "translationPl": "W drugiej tercji gospodarze częściej przenoszą krążek na słabą stronę, aby rozciągnąć obronę."
           },
           {
-            "answer": "раскатка",
-            "translation": "rozjazd",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие раскатка связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „rozjazd” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "отказывается",
+            "translation": "rezygnuje",
+            "textWithGap": "После гола команда не _____ от плана, потому что структура игры остаётся устойчивой.",
+            "fullRu": "После гола команда не отказывается от плана, потому что структура игры остаётся устойчивой.",
+            "translationPl": "Po golu drużyna nie rezygnuje z planu, ponieważ struktura gry pozostaje stabilna."
           },
           {
-            "answer": "удаление",
-            "translation": "kara",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие удаление связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „kara” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "блокированный",
+            "translation": "zablokowany",
+            "textWithGap": "Один _____ бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "fullRu": "Один блокированный бросок меняет вероятность победы почти так же сильно, как выигранное вбрасывание.",
+            "translationPl": "Jeden zablokowany strzał zmienia prawdopodobieństwo zwycięstwa niemal tak mocno jak wygrane wznowienie."
           },
           {
-            "answer": "силовой",
-            "translation": "gra ciałem",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие силовой связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „gra ciałem” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "дисциплине",
+            "translation": "dyscyplinie",
+            "textWithGap": "Капитан после сирены говорит о _____ без шайбы, потому что именно она удержала результат.",
+            "fullRu": "Капитан после сирены говорит о дисциплине без шайбы, потому что именно она удержала результат.",
+            "translationPl": "Kapitan po syrenie mówi o dyscyplinie bez krążka, ponieważ to ona utrzymała wynik."
           },
           {
-            "answer": "перехват",
-            "translation": "przechwyt",
-            "textWithGap": "В подробном аналитическом разборе ключевого эпизода 20 понятие _____ связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "fullRu": "В подробном аналитическом разборе ключевого эпизода 20 понятие перехват связывает тактическое решение пятёрки с контролем пространства, темпа и последующего риска.",
-            "translationPl": "W szczegółowej analizie kluczowej akcji 20 pojęcie „przechwyt” łączy decyzję taktyczną piątki z kontrolą przestrzeni, tempa i późniejszego ryzyka."
+            "answer": "своевременную",
+            "translation": "w porę / terminową",
+            "textWithGap": "Тренерский штаб отдельно отмечает качество смен и _____ подстраховку защитников.",
+            "fullRu": "Тренерский штаб отдельно отмечает качество смен и своевременную подстраховку защитников.",
+            "translationPl": "Sztab trenerski osobno podkreśla jakość zmian i terminową asekurację obrońców."
           }
         ]
       }

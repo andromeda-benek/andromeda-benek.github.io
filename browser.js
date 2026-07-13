@@ -249,7 +249,7 @@ function renderRepeatExercise(exercise, variantIndex) {
     <section class="card">
       <h2>2) Повтори слова · ${escapeHtml(exercise.level)} · zestaw ${variantIndex + 1}/${getTaskCount(exercise.level)}</h2>
       <p class="hint">Najpierw kliknij zdanie z luką, potem kliknij słowo u góry. Użyte słowo robi się zielone. Kliknij wstawione słowo drugi raz, żeby je usunąć.</p>
-      <div class="word-bank">${exercise.wordBank.map((word) => `<button type="button" class="word-button" data-word="${escapeHtml(word.lemma)}">${escapeHtml(word.lemma)}<small>${escapeHtml(word.translation)}</small></button>`).join('')}</div>
+      <div class="word-bank">${exercise.wordBank.map((word) => `<button type="button" class="word-button" data-word="${escapeHtml(word.lemma)}">${escapeHtml(word.lemma)}</button>`).join('')}</div>
       <ol class="gap-list">${exercise.sentences.map((sentence) => `<li><button type="button" class="gap-sentence" data-sentence="${sentence.id}"><span class="sentence-text">${escapeHtml(sentence.textWithGap)}</span><span class="inserted" id="inserted-${sentence.id}" data-sentence="${sentence.id}"></span></button></li>`).join('')}</ol>
       <button type="button" id="check-gaps" class="primary">Sprawdź słowa</button>
       <button type="button" id="clear-gaps" class="secondary">Wyczyść</button>
@@ -327,8 +327,7 @@ async function initApp() {
   let mode = 'text';
   let tasks = generateTaskSet(words, variantIndex, level);
   const renderCurrent = () => {
-    byId('current-level').textContent = level;
-    byId('task-counter').textContent = `zestaw ${variantIndex + 1}/${getTaskCount(level)}`;
+    byId('task-counter').textContent = `Zestaw ${variantIndex + 1}/${getTaskCount(level)}`;
     return mode === 'text' ? renderTextExercise(tasks.textExercise, variantIndex) : renderRepeatExercise(tasks.repeatExercise, variantIndex);
   };
   document.querySelectorAll('[data-level]').forEach((button) => button.addEventListener('click', () => {
