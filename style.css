@@ -326,5 +326,19 @@ body {
 
 @media (max-width: 720px) {
   .mode-picker { grid-template-columns: 1fr; }
+  .level-picker {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+  .level-buttons {
+    width: 100%;
+    grid-template-columns: repeat(4, minmax(0, max-content));
+    justify-content: start;
+    gap: 8px;
+  }
+  .level-buttons button {
+    min-width: 0;
+    padding: 10px 12px;
+  }
   .hero, .card { padding: 20px; }
 }

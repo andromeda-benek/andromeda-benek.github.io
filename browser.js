@@ -203,7 +203,7 @@ function renderTextExercise(exercise, variantIndex) {
       <p class="hint">Przeczytaj tekst po rosyjsku, a potem odpowiedz na 5 pytań. Ten poziom ma ${exercise.sentenceCount} zdań.</p>
       <article class="russian-text" lang="ru">
         <h3>${escapeHtml(exercise.title)}</h3>
-        ${exercise.text.split('. ').map((sentence) => `<p>${escapeHtml(sentence.trim().replace(/\.$/, ''))}.</p>`).join('')}
+        <p>${escapeHtml(exercise.text)}</p>
       </article>
       <form id="quiz-form" class="quiz">
         ${exercise.questions.map((q, index) => `
